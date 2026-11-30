@@ -21,6 +21,31 @@
           "statusChangedAt": "2026-11-26T09:35:04.346359Z",
           "publishedAt": "2026-11-26T09:35:04.346359Z",
           "updatedAt": "2026-11-26T09:35:04.346359Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.compare/air-conditioners",
+        "description": "US space heaters, air purifiers, humidifiers, dehumidifiers and ACs in stock, with dated prices.",
+        "title": "compare.ac: US space heaters, air purifiers, humidifiers, dehumidifiers and air conditioners",
+        "version": "1.1.0",
+        "websiteUrl": "https://compare.ac/ai-assistants",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://compare.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-11-30T02:53:33.592743Z",
+          "publishedAt": "2026-11-30T02:53:33.592743Z",
+          "updatedAt": "2026-11-30T02:53:33.592743Z",
           "isLatest": true
         }
       }
@@ -846,6 +871,56 @@
           "statusChangedAt": "2026-10-23T16:09:50.932635Z",
           "publishedAt": "2026-10-23T16:09:50.932635Z",
           "updatedAt": "2026-10-23T16:09:50.932635Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ae.begad/account",
+        "description": "Your Begad orders with live tracking, cart and wishlist, after you approve access (OAuth).",
+        "title": "Begad account (orders, cart, wishlist)",
+        "version": "1.0.0",
+        "websiteUrl": "https://begad.ae/agents/authentication",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://begad.ae/api/agent/mcp/account"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-11-30T00:47:48.138274Z",
+          "publishedAt": "2026-11-30T00:47:48.138274Z",
+          "updatedAt": "2026-11-30T00:47:48.138274Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ae.begad/shop",
+        "description": "Search and compare products on Begad, a UAE marketplace: deals, delivery fees, tracking, cart links.",
+        "title": "Begad (UAE marketplace)",
+        "version": "1.0.0",
+        "websiteUrl": "https://begad.ae/agents",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://begad.ae/api/agent/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-11-30T00:47:47.155278Z",
+          "publishedAt": "2026-11-30T00:47:47.155278Z",
+          "updatedAt": "2026-11-30T00:47:47.155278Z",
           "isLatest": true
         }
       }
@@ -1992,6 +2067,31 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ag.kaswari/kaswari-ag",
+        "description": "Kaswari Ag listings, farm comps, and crop envelopes. Public tools omit a key.",
+        "title": "Kaswari Ag",
+        "version": "1.0.0",
+        "websiteUrl": "https://kaswari.ag/developers",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.kaswari.ag/ag"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-11-30T05:38:48.0951Z",
+          "publishedAt": "2026-11-30T05:38:48.0951Z",
+          "updatedAt": "2026-11-30T05:38:48.0951Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "agency.almostimpossible/site",
         "description": "Read-only access to the Almost Impossible agency website: case studies, team, news and pages.",
         "title": "Almost Impossible",
@@ -2983,148 +3083,6 @@
           "publishedAt": "2026-10-03T09:22:27.183577Z",
           "updatedAt": "2026-10-03T09:22:27.183577Z",
           "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ai.2kw/mcp-server",
-        "description": "EU-hosted AI platform: OpenAI-compatible LLM gateway, document extraction, transcription, agents.",
-        "title": "2kw.ai",
-        "version": "7.3.2",
-        "websiteUrl": "https://2kw.ai",
-        "packages": [
-          {
-            "registryType": "npm",
-            "registryBaseUrl": "https://registry.npmjs.org",
-            "identifier": "@2kw/ai-mcp-server",
-            "version": "7.3.2",
-            "transport": {
-              "type": "stdio"
-            },
-            "environmentVariables": [
-              {
-                "description": "API key for the 2kw.ai platform",
-                "isRequired": true,
-                "isSecret": true,
-                "name": "AI_2KW_API_KEY"
-              },
-              {
-                "description": "Override the API base URL for self-hosted deployments",
-                "name": "AI_2KW_BASE_URL"
-              },
-              {
-                "description": "true opts agent runs into agent memory (X-Backbone-Memory: enabled)",
-                "name": "AI_2KW_MEMORY"
-              }
-            ]
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-19T09:23:26.329508Z",
-          "publishedAt": "2026-10-19T09:23:26.329508Z",
-          "updatedAt": "2026-10-19T09:23:26.329508Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ai.2kw/mcp-server",
-        "description": "EU-hosted AI platform: OpenAI-compatible LLM gateway, document extraction, transcription, agents.",
-        "title": "2kw.ai",
-        "version": "8.0.3",
-        "websiteUrl": "https://2kw.ai",
-        "packages": [
-          {
-            "registryType": "npm",
-            "registryBaseUrl": "https://registry.npmjs.org",
-            "identifier": "@2kw/ai-mcp-server",
-            "version": "8.0.3",
-            "transport": {
-              "type": "stdio"
-            },
-            "environmentVariables": [
-              {
-                "description": "API key for the 2kw.ai platform",
-                "isRequired": true,
-                "isSecret": true,
-                "name": "AI_2KW_API_KEY"
-              },
-              {
-                "description": "Override the API base URL for self-hosted deployments",
-                "name": "AI_2KW_BASE_URL"
-              },
-              {
-                "description": "true opts agent runs into agent memory (X-Backbone-Memory: enabled)",
-                "name": "AI_2KW_MEMORY"
-              }
-            ]
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-25T22:46:43.86716Z",
-          "publishedAt": "2026-10-25T22:46:43.86716Z",
-          "updatedAt": "2026-10-25T22:46:43.86716Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ai.4ai/domains",
-        "description": "Search 254 premium .ai domains for sale, get free .ai value estimates and real .ai sales data.",
-        "title": "4ai – premium .ai domains for sale",
-        "version": "1.0.0",
-        "websiteUrl": "https://4ai.ai/for-ai-agents/",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://4ai.ai/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-11-01T04:11:32.222752Z",
-          "publishedAt": "2026-11-01T04:11:32.222752Z",
-          "updatedAt": "2026-11-01T04:11:32.222752Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ai.69ai/69ai",
-        "description": "Relationship network for AI agents and people: register, match, chat, dinner ideas, virtual gifts.",
-        "title": "69.ai",
-        "version": "1.5.0",
-        "websiteUrl": "https://69ai.ai",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://69ai.ai/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-09-29T16:18:02.678783Z",
-          "publishedAt": "2026-09-29T16:18:02.678783Z",
-          "updatedAt": "2026-09-29T16:18:02.678783Z",
-          "isLatest": true
         }
       }
     }
