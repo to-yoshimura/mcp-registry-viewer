@@ -728,6 +728,31 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ad.spiral/spiral",
+        "description": "Research competitor ads, spot creative trends, and generate ads for your app.",
+        "title": "Spiral",
+        "version": "1.0.0",
+        "websiteUrl": "https://spiral.ad",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://public-api.spiral.ad/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-03T18:39:53.352296Z",
+          "publishedAt": "2026-12-03T18:39:53.352296Z",
+          "updatedAt": "2026-12-03T18:39:53.352296Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "ad.tide/mcp",
         "description": "Sui blockchain data in plain English: transactions, wallets, coins, balances, fund flows and SQL.",
         "title": "tide",
@@ -803,6 +828,31 @@
           "statusChangedAt": "2026-11-10T08:53:20.037278Z",
           "publishedAt": "2026-11-10T08:53:20.037278Z",
           "updatedAt": "2026-11-10T08:53:20.037278Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ae.alexeysound/alexey-sound",
+        "description": "Find and book a location sound recordist / production sound mixer in Dubai and the UAE.",
+        "title": "Alexey Sound — sound recordist, Dubai",
+        "version": "1.0.1",
+        "websiteUrl": "https://alexeysound.ae",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://alexeysound.ae/agent.php"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-03T12:41:37.289823Z",
+          "publishedAt": "2026-12-03T12:41:37.289823Z",
+          "updatedAt": "2026-12-03T12:41:37.289823Z",
           "isLatest": true
         }
       }
@@ -3025,69 +3075,6 @@
           "publishedAt": "2026-11-24T08:24:45.546633Z",
           "updatedAt": "2026-11-24T08:24:45.546633Z",
           "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ai.1clickwebsite/mcp",
-        "description": "Build and edit WordPress websites for local service businesses and run Lead Gen demo-site batches.",
-        "title": "1ClickWebsite",
-        "version": "1.0.0",
-        "websiteUrl": "https://www.1clickwebsite.ai/docs/mcp",
-        "icons": [
-          {
-            "src": "https://www.1clickwebsite.ai/app-icon.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "256x256"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://www.1clickwebsite.ai/api/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-05T09:31:32.655518Z",
-          "publishedAt": "2026-10-05T09:31:32.655518Z",
-          "updatedAt": "2026-10-05T09:31:32.655518Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ai.1court.state/court-directory",
-        "description": "US county court directory: clerk, courthouse address, e-filing, filing fees, and case lookup.",
-        "title": "1Court Directory",
-        "version": "1.0.0",
-        "websiteUrl": "https://state.1court.ai/developers",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://state.1court.ai/api/mcp"
-          },
-          {
-            "type": "sse",
-            "url": "https://state.1court.ai/api/sse"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-21T01:56:14.481942Z",
-          "publishedAt": "2026-10-21T01:56:14.481942Z",
-          "updatedAt": "2026-10-21T01:56:14.481942Z",
-          "isLatest": false
         }
       }
     }
