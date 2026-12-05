@@ -1652,6 +1652,40 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ae.nineloops/nineloops",
+        "description": "Your team's tasks, projects, docs, chat and time in nineloops, as you, under your workspace's rules.",
+        "title": "nineloops",
+        "version": "2.0.0",
+        "websiteUrl": "https://nineloops.ae/support/connect-ai-assistants",
+        "icons": [
+          {
+            "src": "https://nineloops.ae/icon-512.png",
+            "mimeType": "image/png",
+            "sizes": [
+              "512x512"
+            ]
+          }
+        ],
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.nineloops.ae/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-04T12:49:43.779105Z",
+          "publishedAt": "2026-12-04T12:49:43.779105Z",
+          "updatedAt": "2026-12-04T12:49:43.779105Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "ae.plantguide/dubai-gardening",
         "description": "What to plant in Dubai each month, plant care in the heat, garden styles and Garden Care prices.",
         "title": "Plant Guide: Dubai gardening research",
@@ -3036,45 +3070,6 @@
           "publishedAt": "2026-11-24T06:04:12.728744Z",
           "updatedAt": "2026-11-24T06:04:12.728744Z",
           "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ai.1alexander/ai-visibility-tracker",
-        "description": "Track brand mentions, citations and competitor visibility across ChatGPT, Gemini, Perplexity & more.",
-        "title": "1Alexander AI Visibility Tracker",
-        "repository": {
-          "url": "https://github.com/1alexander-ai/ai-visibility-tracker-mcp",
-          "source": "github",
-          "id": "1463732476"
-        },
-        "version": "1.0.1",
-        "websiteUrl": "https://1alexander.ai/ai-visibility-tracker/mcp",
-        "icons": [
-          {
-            "src": "https://1alexander.ai/ai-visibility-tracker/mcp/icon.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "512x512"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://1alexander.ai/ai-visibility-tracker/api/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-11-24T08:24:45.546633Z",
-          "publishedAt": "2026-11-24T08:24:45.546633Z",
-          "updatedAt": "2026-11-24T08:24:45.546633Z",
-          "isLatest": true
         }
       }
     }
