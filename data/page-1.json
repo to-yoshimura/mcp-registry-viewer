@@ -1686,6 +1686,31 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ae.ovation/properties",
+        "description": "Dubai off-plan projects: search, compare, exact bedroom prices, Metro insights, call requests.",
+        "title": "Ovation Properties",
+        "version": "0.1.1",
+        "websiteUrl": "https://ovation.ae",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.ovation.ae/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-09T07:37:55.341641Z",
+          "publishedAt": "2026-12-09T07:37:55.341641Z",
+          "updatedAt": "2026-12-09T07:37:55.341641Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "ae.plantguide/dubai-gardening",
         "description": "What to plant in Dubai each month, plant care in the heat, garden styles and Garden Care prices.",
         "title": "Plant Guide: Dubai gardening research",
@@ -3010,60 +3035,6 @@
           "publishedAt": "2026-10-09T06:44:05.355229Z",
           "updatedAt": "2026-10-09T06:44:05.355229Z",
           "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ai.1325/mcp",
-        "description": "Verified directory of 44,000+ Black-owned U.S. businesses. Search, maps, loyalty rewards.",
-        "title": "1325.AI",
-        "repository": {
-          "url": "https://github.com/1325ai/1325ai",
-          "source": "github"
-        },
-        "version": "0.1.0",
-        "websiteUrl": "https://1325.ai",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://agoclnqfyinwjxdmjnns.supabase.co/functions/v1/mcp"
-          }
-        ],
-        "_meta": {
-          "io.modelcontextprotocol.registry/publisher-provided": {
-            "categories": [
-              "directory",
-              "commerce",
-              "loyalty",
-              "local-business"
-            ],
-            "contact": "support@1325.ai",
-            "keywords": [
-              "black-owned",
-              "black-business",
-              "buy-black",
-              "support-black-business",
-              "minority-owned",
-              "bipoc",
-              "small-business-saturday",
-              "juneteenth",
-              "black-history-month",
-              "directory",
-              "loyalty-rewards"
-            ],
-            "publisher": "1325.AI (Mansa Musa Marketplace)"
-          }
-        }
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-07-10T05:01:17.106808Z",
-          "publishedAt": "2026-07-10T05:01:17.106808Z",
-          "updatedAt": "2026-07-10T05:01:17.106808Z",
-          "isLatest": false
         }
       }
     }
