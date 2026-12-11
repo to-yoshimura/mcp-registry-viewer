@@ -588,6 +588,59 @@
           "statusChangedAt": "2026-11-03T23:36:32.020466Z",
           "publishedAt": "2026-11-03T23:36:32.020466Z",
           "updatedAt": "2026-11-03T23:36:32.020466Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ad.apogee/apogee",
+        "description": "The agentic ad system: AI agents launch & scale Meta, TikTok, Snapchat ads in bulk. Pinterest stats.",
+        "title": "Apogee: The Agentic Ad System for Meta, TikTok & Snapchat",
+        "repository": {
+          "url": "https://github.com/ApogeeGIT/apogee-mcp",
+          "source": "github"
+        },
+        "version": "1.2.0",
+        "websiteUrl": "https://www.apogee.ad/developers/mcp/",
+        "icons": [
+          {
+            "src": "https://app.apogee.ad/apogee-icon-512.png",
+            "mimeType": "image/png",
+            "sizes": [
+              "512x512"
+            ]
+          }
+        ],
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://app.apogee.ad/mcp"
+          }
+        ],
+        "_meta": {
+          "io.modelcontextprotocol.registry/publisher-provided": {
+            "ad.apogee": {
+              "authentication": "OAuth 2.1 discovered from the endpoint's 401 (RFC 9728), or an Apogee API key sent as Authorization: Bearer apk_…",
+              "documentation": "https://www.apogee.ad/developers/mcp/",
+              "platforms": [
+                "Meta",
+                "TikTok",
+                "Snapchat",
+                "Pinterest (performance reads)"
+              ],
+              "serverCard": "https://app.apogee.ad/.well-known/mcp/server-card.json"
+            }
+          }
+        }
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-10T22:19:50.242102Z",
+          "publishedAt": "2026-12-10T22:19:50.242102Z",
+          "updatedAt": "2026-12-10T22:19:50.242102Z",
           "isLatest": true
         }
       }
@@ -2421,6 +2474,30 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ag.rainbow/swap",
+        "description": "Compare TON DEX routes, get swap quotes, and prepare unsigned transactions for wallet approval.",
+        "title": "Rainbow Swap",
+        "version": "1.0.0",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://api.rainbow.ag/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-11T06:38:14.373847Z",
+          "publishedAt": "2026-12-11T06:38:14.373847Z",
+          "updatedAt": "2026-12-11T06:38:14.373847Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "agency.almostimpossible/site",
         "description": "Read-only access to the Almost Impossible agency website: case studies, team, news and pages.",
         "title": "Almost Impossible",
@@ -2991,56 +3068,6 @@
           "statusChangedAt": "2026-10-31T04:11:36.857336Z",
           "publishedAt": "2026-10-31T04:11:36.857336Z",
           "updatedAt": "2026-10-31T04:11:36.857336Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "agency.zoll/ausfuhr",
-        "description": "Regeln und Suchen zur Ausfuhr aus der EU: Kumulierung, Präferenznachweis, Incoterms, Warennummer",
-        "title": "zoll.agency",
-        "version": "1.0.0",
-        "websiteUrl": "https://zoll.agency/werkzeuge",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://zoll.agency/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-24T14:11:05.083261Z",
-          "publishedAt": "2026-10-24T14:11:05.083261Z",
-          "updatedAt": "2026-10-24T14:11:05.083261Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ai.0miss/receptionist",
-        "description": "AI receptionist that answers missed calls for local businesses: facts, pricing, loss estimate.",
-        "title": "0miss: AI receptionist for missed calls",
-        "version": "1.0.0",
-        "websiteUrl": "https://0miss.ai",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://0miss.ai/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-02T10:39:47.490962Z",
-          "publishedAt": "2026-12-02T10:39:47.490962Z",
-          "updatedAt": "2026-12-02T10:39:47.490962Z",
           "isLatest": true
         }
       }
