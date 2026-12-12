@@ -1732,6 +1732,31 @@
           "statusChangedAt": "2026-11-09T17:22:02.31281Z",
           "publishedAt": "2026-11-09T17:22:02.31281Z",
           "updatedAt": "2026-11-09T17:22:02.31281Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ae.mrk/dubai-property",
+        "description": "MRK Real Estate Brokers (RERA 17024): Dubai projects with photos, prices, developers and costs.",
+        "title": "MRK Real Estate Brokers",
+        "version": "1.0.2",
+        "websiteUrl": "https://mrk.ae",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mrk.ae/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-11T21:09:50.057753Z",
+          "publishedAt": "2026-12-11T21:09:50.057753Z",
+          "updatedAt": "2026-12-11T21:09:50.057753Z",
           "isLatest": true
         }
       }
@@ -3036,38 +3061,6 @@
           "statusChangedAt": "2026-09-13T05:48:39.780486Z",
           "publishedAt": "2026-09-13T05:48:39.780486Z",
           "updatedAt": "2026-09-13T05:48:39.780486Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
-        "name": "agency.thirdhemisphere/ai-authority-index",
-        "description": "Read-only CRISP scores and AI visibility data from Third Hemisphere's AI Authority Index.",
-        "title": "Third Hemisphere AI Authority Index",
-        "version": "1.0.0",
-        "websiteUrl": "https://thirdhemisphere.agency/ai-authority-index/data",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://thirdhemisphere.agency/mcp",
-            "headers": [
-              {
-                "description": "Optional free API key for higher rate limits. Request one at https://thirdhemisphere.agency/ai-authority-index/data",
-                "isSecret": true,
-                "name": "x-api-key"
-              }
-            ]
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-31T04:11:36.857336Z",
-          "publishedAt": "2026-10-31T04:11:36.857336Z",
-          "updatedAt": "2026-10-31T04:11:36.857336Z",
           "isLatest": true
         }
       }
