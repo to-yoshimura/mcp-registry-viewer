@@ -1944,6 +1944,31 @@
           "statusChangedAt": "2026-12-09T07:37:55.341641Z",
           "publishedAt": "2026-12-09T07:37:55.341641Z",
           "updatedAt": "2026-12-09T07:37:55.341641Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ae.ovation/properties",
+        "description": "Dubai real estate by Ovation Properties: off-plan projects, prices, launches and guides.",
+        "title": "Ovation Properties",
+        "version": "0.2.0",
+        "websiteUrl": "https://ovation.ae",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.ovation.ae/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-18T05:51:54.232905Z",
+          "publishedAt": "2026-12-18T05:51:54.232905Z",
+          "updatedAt": "2026-12-18T05:51:54.232905Z",
           "isLatest": true
         }
       }
@@ -3045,44 +3070,6 @@
           "statusChangedAt": "2026-11-25T15:42:54.702245Z",
           "publishedAt": "2026-11-25T15:42:54.702245Z",
           "updatedAt": "2026-11-25T15:42:54.702245Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "agency.marketinc/marcus",
-        "description": "AI content for marketing: images, video with captions, voice, music and Studio editing.",
-        "title": "Marcus",
-        "repository": {
-          "url": "https://github.com/MarketINC/marcus-plugins",
-          "source": "github"
-        },
-        "version": "1.0.1",
-        "websiteUrl": "https://marcus.marketinc.agency/en/mcp",
-        "icons": [
-          {
-            "src": "https://marcus.marketinc.agency/brand/marcus-app-icon.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "512x512"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://marcus.marketinc.agency/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-10T03:08:29.432227Z",
-          "publishedAt": "2026-12-10T03:08:29.432227Z",
-          "updatedAt": "2026-12-10T03:08:29.432227Z",
           "isLatest": true
         }
       }
