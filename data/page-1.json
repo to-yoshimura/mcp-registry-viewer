@@ -3,6 +3,40 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.colleague/meeting-polls",
+        "description": "Create meeting polls, compare time zones, and share voting links. No account needed to start.",
+        "title": "Colleague Meeting Polls",
+        "version": "0.2.0",
+        "websiteUrl": "https://colleague.ac/polls/",
+        "icons": [
+          {
+            "src": "https://colleague.ac/polls/assets/colleague-logo.png",
+            "mimeType": "image/png",
+            "sizes": [
+              "512x512"
+            ]
+          }
+        ],
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://colleague.ac/polls/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-19T09:34:45.961138Z",
+          "publishedAt": "2026-12-19T09:34:45.961138Z",
+          "updatedAt": "2026-12-19T09:34:45.961138Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "ac.compare/air-conditioners",
         "description": "US air conditioners, heat pumps and space heaters in stock, with dated store prices and room sizing.",
         "title": "compare.ac: US air conditioner, heat pump and space heater prices",
@@ -940,6 +974,31 @@
           "statusChangedAt": "2026-11-14T10:27:16.913528Z",
           "publishedAt": "2026-11-14T10:27:16.913528Z",
           "updatedAt": "2026-11-14T10:27:16.913528Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ad.tributs/mcp",
+        "description": "Andorran accounting and tax data in Tributs: read invoices, bank, IGI filings; prepare drafts.",
+        "title": "Tributs",
+        "version": "1.1.0",
+        "websiteUrl": "https://tributs.ad/en/ai",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.tributs.ad/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-19T15:46:44.347948Z",
+          "publishedAt": "2026-12-19T15:46:44.347948Z",
+          "updatedAt": "2026-12-19T15:46:44.347948Z",
           "isLatest": true
         }
       }
@@ -2317,6 +2376,31 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ae.wevalue/wevalue-ai",
+        "description": "Indicative UAE property valuations, value ranges, price per sqft and comparable sales.",
+        "title": "WeValue AI",
+        "version": "1.0.0",
+        "websiteUrl": "https://www.wevalueuae.ae/",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://wevalue-prod-8cac80b53987.herokuapp.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-19T09:15:37.043708Z",
+          "publishedAt": "2026-12-19T09:15:37.043708Z",
+          "updatedAt": "2026-12-19T09:15:37.043708Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "aero.avioverse/library",
         "description": "EASA regulations with AMC and GM, and EASA definitions, read-only, each with its page to cite",
         "title": "Avioverse EASA library",
@@ -2418,6 +2502,56 @@
           "statusChangedAt": "2026-10-09T21:06:19.122059Z",
           "publishedAt": "2026-10-09T21:06:19.122059Z",
           "updatedAt": "2026-10-09T21:06:19.122059Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "aero.vibe/vibe-talk",
+        "description": "Ask about live airport delays, weather and route constraints. Vibe subscriber sign-in via OAuth.",
+        "title": "Talk to Vibe",
+        "version": "1.0.0",
+        "websiteUrl": "https://vibe.aero/ai",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://vibe.aero/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-19T18:34:17.795808Z",
+          "publishedAt": "2026-12-19T18:34:17.795808Z",
+          "updatedAt": "2026-12-19T18:34:17.795808Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "aero.vibe/vibe-talk",
+        "description": "Track flights and analyze airport delays, weather, EDCTs, fleets and reroutes. Vibe OAuth sign-in.",
+        "title": "Talk to Vibe",
+        "version": "1.0.1",
+        "websiteUrl": "https://vibe.aero/ai",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://vibe.aero/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-19T18:38:05.052766Z",
+          "publishedAt": "2026-12-19T18:38:05.052766Z",
+          "updatedAt": "2026-12-19T18:38:05.052766Z",
           "isLatest": true
         }
       }
@@ -2936,167 +3070,6 @@
           "publishedAt": "2026-08-03T10:29:06.593837Z",
           "updatedAt": "2026-08-03T10:29:06.593837Z",
           "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "agency.goji/goji",
-        "description": "Answers on AEO, SEO, web and brand from GOJI's published material. Melbourne, Australia.",
-        "repository": {
-          "url": "https://github.com/goji-agency/goji-mcp",
-          "source": "github"
-        },
-        "version": "1.0.1",
-        "websiteUrl": "https://goji.agency",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mcp.goji.agency/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-08-13T13:12:26.047978Z",
-          "publishedAt": "2026-08-13T13:12:26.047978Z",
-          "updatedAt": "2026-08-13T13:12:26.047978Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "agency.granek.signal/signal",
-        "description": "B2B sales intelligence: companies with a fresh buying trigger, dossiers, decision makers, sources.",
-        "title": "Granek Signal",
-        "version": "1.0.0",
-        "websiteUrl": "https://signal.granek.agency",
-        "icons": [
-          {
-            "src": "https://signal.granek.agency/static/favicon.svg",
-            "mimeType": "image/svg+xml"
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://signal.granek.agency/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-11-08T00:06:11.297041Z",
-          "publishedAt": "2026-11-08T00:06:11.297041Z",
-          "updatedAt": "2026-11-08T00:06:11.297041Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "agency.justidea/justidea-agency",
-        "description": "Services, published prices, site search and sales inquiries of JustIdea, a Polish e-commerce agency.",
-        "title": "JustIdea Agency",
-        "version": "1.0.0",
-        "websiteUrl": "https://justidea.agency/",
-        "icons": [
-          {
-            "src": "https://justidea.agency/icon-512.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "512x512"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://justidea.agency/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-09-27T23:11:35.114076Z",
-          "publishedAt": "2026-09-27T23:11:35.114076Z",
-          "updatedAt": "2026-09-27T23:11:35.114076Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "agency.justidea/justidea-agency",
-        "description": "Services, prices, inquiries and free analytics and AI visibility scans by JustIdea, a Polish agency.",
-        "title": "JustIdea Agency",
-        "version": "1.1.0",
-        "websiteUrl": "https://justidea.agency/",
-        "icons": [
-          {
-            "src": "https://justidea.agency/icon-512.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "512x512"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://justidea.agency/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-04T01:59:27.439267Z",
-          "publishedAt": "2026-10-04T01:59:27.439267Z",
-          "updatedAt": "2026-10-04T01:59:27.439267Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "agency.justidea/justidea-agency",
-        "description": "Services, prices, inquiries and free analytics, AI and Google visibility scans by JustIdea, Poland.",
-        "title": "JustIdea Agency",
-        "version": "1.2.0",
-        "websiteUrl": "https://justidea.agency/",
-        "icons": [
-          {
-            "src": "https://justidea.agency/icon-512.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "512x512"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://justidea.agency/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-10T00:31:54.538632Z",
-          "publishedAt": "2026-10-10T00:31:54.538632Z",
-          "updatedAt": "2026-10-10T00:31:54.538632Z",
-          "isLatest": true
         }
       }
     }
