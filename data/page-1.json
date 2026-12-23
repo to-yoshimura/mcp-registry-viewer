@@ -105,6 +105,31 @@
           "statusChangedAt": "2026-12-13T05:34:20.064657Z",
           "publishedAt": "2026-12-13T05:34:20.064657Z",
           "updatedAt": "2026-12-13T05:34:20.064657Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.compare/air-conditioners",
+        "description": "US heat pump rebates by state and utility, live AC, mini split, heater & dehumidifier prices.",
+        "title": "compare.ac: US Heat Pump Rebates by State, AC, Heat Pump & Heater Prices, Open Dataset",
+        "version": "1.3.0",
+        "websiteUrl": "https://compare.ac/ai-assistants",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://compare.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-23T06:57:39.802049Z",
+          "publishedAt": "2026-12-23T06:57:39.802049Z",
+          "updatedAt": "2026-12-23T06:57:39.802049Z",
           "isLatest": true
         }
       }
@@ -561,6 +586,90 @@
           "statusChangedAt": "2026-11-21T18:01:37.133183Z",
           "publishedAt": "2026-11-21T18:01:37.133183Z",
           "updatedAt": "2026-11-21T18:01:37.133183Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "academy.pokerayou/cobblemon-data",
+        "description": "Cobblemon 1.8.4 facts: spawns, evolutions, drops, recipes, TMs, moves, add-ons. No network.",
+        "title": "Cobblemon data",
+        "repository": {
+          "url": "https://github.com/NYL3E/cobblemon-mcp",
+          "source": "github"
+        },
+        "version": "1.0.0",
+        "websiteUrl": "https://pokerayou.academy/en/cobblemon-mcp-server/",
+        "icons": [
+          {
+            "src": "https://pokerayou.academy/icon-192.png",
+            "mimeType": "image/png",
+            "sizes": [
+              "192x192"
+            ]
+          }
+        ],
+        "packages": [
+          {
+            "registryType": "mcpb",
+            "identifier": "https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.0/cobblemon-mcp-1.0.0.mcpb",
+            "fileSha256": "93d146beb7ae68f4f2cd1a1527820b3b88856e1d9cf8025f057712554cd45bc8",
+            "transport": {
+              "type": "stdio"
+            }
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-23T03:55:46.041668Z",
+          "publishedAt": "2026-12-23T03:55:46.041668Z",
+          "updatedAt": "2026-12-23T03:55:46.041668Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "academy.pokerayou/cobblemon-data",
+        "description": "Cobblemon 1.8.4 facts: spawns, evolutions, drops, recipes, TMs, moves, add-ons. No network.",
+        "title": "Cobblemon data",
+        "repository": {
+          "url": "https://github.com/NYL3E/cobblemon-mcp",
+          "source": "github"
+        },
+        "version": "1.0.1",
+        "websiteUrl": "https://pokerayou.academy/en/cobblemon-mcp-server/",
+        "icons": [
+          {
+            "src": "https://pokerayou.academy/icon-192.png",
+            "mimeType": "image/png",
+            "sizes": [
+              "192x192"
+            ]
+          }
+        ],
+        "packages": [
+          {
+            "registryType": "mcpb",
+            "identifier": "https://github.com/NYL3E/cobblemon-mcp/releases/download/v1.0.1/cobblemon-mcp-1.0.1.mcpb",
+            "fileSha256": "d66efe4c4dbc10d4ebf2c2ef90cbea2507ce936bca3264d09d3afb65a276fbb3",
+            "transport": {
+              "type": "stdio"
+            }
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-23T05:12:31.733217Z",
+          "publishedAt": "2026-12-23T05:12:31.733217Z",
+          "updatedAt": "2026-12-23T05:12:31.733217Z",
           "isLatest": true
         }
       }
@@ -2973,103 +3082,6 @@
           "publishedAt": "2026-11-17T21:04:09.09325Z",
           "updatedAt": "2026-11-17T21:04:09.09325Z",
           "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "agency.extremely/agency",
-        "description": "Your agency of AI agents in your AI app: what agents did, approvals, requests, jobs and reports.",
-        "title": "EXTREMELY agency",
-        "repository": {
-          "url": "https://github.com/maxkxd/extremely-autonomous-agents",
-          "source": "github",
-          "subfolder": "packages/agency-mcp"
-        },
-        "version": "0.1.0",
-        "websiteUrl": "https://extremely.agency",
-        "packages": [
-          {
-            "registryType": "npm",
-            "identifier": "@extremely-agency/mcp",
-            "version": "0.1.0",
-            "transport": {
-              "type": "stdio"
-            }
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-11-05T13:03:58.930475Z",
-          "publishedAt": "2026-11-05T13:03:58.930475Z",
-          "updatedAt": "2026-11-05T13:03:58.930475Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "agency.extremely/agency",
-        "description": "Your agency of AI agents in your AI app: what agents did, approvals, requests, jobs and reports.",
-        "title": "EXTREMELY agency",
-        "repository": {
-          "url": "https://github.com/maxkxd/extremely-autonomous-agents",
-          "source": "github",
-          "subfolder": "packages/agency-mcp"
-        },
-        "version": "0.1.1",
-        "websiteUrl": "https://extremely.agency",
-        "packages": [
-          {
-            "registryType": "npm",
-            "identifier": "@extremely-agency/mcp",
-            "version": "0.1.1",
-            "transport": {
-              "type": "stdio"
-            }
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-11-05T13:13:18.17912Z",
-          "publishedAt": "2026-11-05T13:13:18.17912Z",
-          "updatedAt": "2026-11-05T13:13:18.17912Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "agency.goji/goji",
-        "description": "AEO, SEO, web and brand answers from a Melbourne agency's published glossary, guides and pricing.",
-        "repository": {
-          "url": "https://github.com/goji-agency/website",
-          "source": "github",
-          "subfolder": "mcp"
-        },
-        "version": "1.0.0",
-        "websiteUrl": "https://goji.agency",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mcp.goji.agency/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-08-03T10:29:06.593837Z",
-          "publishedAt": "2026-08-03T10:29:06.593837Z",
-          "updatedAt": "2026-08-03T10:29:06.593837Z",
-          "isLatest": false
         }
       }
     }
