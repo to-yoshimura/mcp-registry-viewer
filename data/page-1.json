@@ -130,6 +130,81 @@
           "statusChangedAt": "2026-12-23T06:57:39.802049Z",
           "publishedAt": "2026-12-23T06:57:39.802049Z",
           "updatedAt": "2026-12-23T06:57:39.802049Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.compare/air-conditioners",
+        "description": "Is a contractor's HVAC quote fair? Heat pump rebates by state, live AC, mini split & heater prices.",
+        "title": "compare.ac: HVAC Quote Check, US Heat Pump Rebates, AC & Heater Prices, Open Dataset",
+        "version": "1.4.0",
+        "websiteUrl": "https://compare.ac/ai-assistants",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://compare.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-24T19:22:38.062719Z",
+          "publishedAt": "2026-12-24T19:22:38.062719Z",
+          "updatedAt": "2026-12-24T19:22:38.062719Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.compare/air-conditioners",
+        "description": "Is a contractor's HVAC quote fair? Heat pump rebates by state, live AC, mini split & heater prices.",
+        "title": "compare.ac: HVAC Quote Check, US Heat Pump Rebates, AC & Heater Prices, Open Dataset",
+        "version": "1.6.0",
+        "websiteUrl": "https://compare.ac/ai-assistants",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://compare.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-25T08:12:15.951429Z",
+          "publishedAt": "2026-12-25T08:12:15.951429Z",
+          "updatedAt": "2026-12-25T08:12:15.951429Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.compare/air-conditioners",
+        "description": "Is an HVAC quote or repair price fair? Heat pump rebates by state, live AC & heater prices.",
+        "title": "compare.ac: HVAC Quote Check, US Heat Pump Rebates, AC & Heater Prices, Open Dataset",
+        "version": "1.7.0",
+        "websiteUrl": "https://compare.ac/ai-assistants",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://compare.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-25T09:30:11.615748Z",
+          "publishedAt": "2026-12-25T09:30:11.615748Z",
+          "updatedAt": "2026-12-25T09:30:11.615748Z",
           "isLatest": true
         }
       }
@@ -3025,95 +3100,6 @@
           "statusChangedAt": "2026-12-18T13:24:15.822431Z",
           "publishedAt": "2026-12-18T13:24:15.822431Z",
           "updatedAt": "2026-12-18T13:24:15.822431Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "africa.ugc/ugc",
-        "description": "The Human Ad Network. Campaigns, clipping, and Clip Studio from chat.",
-        "title": "UGC, the Human Ad Network",
-        "version": "1.0.0",
-        "websiteUrl": "https://ugc.africa",
-        "icons": [
-          {
-            "src": "https://ugc.africa/icon-512.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "512x512"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://api.ugc.africa/mcp"
-          }
-        ],
-        "_meta": {
-          "io.modelcontextprotocol.registry/publisher-provided": {
-            "longDescription": "UGC is the Human Ad Network for brands and creators. Connect your UGC account to list and create campaigns, run clip campaigns, discover open creator slots, reserve and submit work, edit in Clip Studio, check wallets, and fund campaigns - all from chat. Tools only access data for the signed-in account. Always confirm before funding or other money-moving actions. UGC is a global product (not region-locked)."
-          }
-        }
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-03T16:28:09.054327Z",
-          "publishedAt": "2026-10-03T16:28:09.054327Z",
-          "updatedAt": "2026-10-03T16:28:09.054327Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ag.hood/name-service",
-        "description": "Resolve .hood names on Robinhood Chain — forward/reverse, text records, availability & pricing.",
-        "title": "hood. — .hood name service",
-        "version": "0.1.0",
-        "websiteUrl": "https://www.hood.ag/docs",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://www.hood.ag/api/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-07-10T04:58:06.628668Z",
-          "publishedAt": "2026-07-10T04:58:06.628668Z",
-          "updatedAt": "2026-07-10T04:58:06.628668Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ag.kaswari/kaswari-ag",
-        "description": "Kaswari Ag listings, farm comps, and crop envelopes. Public tools omit a key.",
-        "title": "Kaswari Ag",
-        "version": "1.0.0",
-        "websiteUrl": "https://kaswari.ag/developers",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mcp.kaswari.ag/ag"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-11-30T05:38:48.0951Z",
-          "publishedAt": "2026-11-30T05:38:48.0951Z",
-          "updatedAt": "2026-11-30T05:38:48.0951Z",
           "isLatest": true
         }
       }
