@@ -88,6 +88,106 @@
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "ac.compare/air-conditioners",
+        "description": "HVAC quote check, heat pump rebates, repair costs, error codes, CO alarms & live AC prices.",
+        "title": "compare.ac: HVAC Quote Check, Heat Pump Rebates, Permit Rules, AC & Heater Prices",
+        "version": "1.10.0",
+        "websiteUrl": "https://compare.ac/ai-assistants",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://compare.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-25T16:45:53.50568Z",
+          "publishedAt": "2026-12-25T16:45:53.50568Z",
+          "updatedAt": "2026-12-25T16:45:53.50568Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.compare/air-conditioners",
+        "description": "HVAC quote check, rebates, repair costs, fuel calculators, contractor software & live AC prices.",
+        "title": "compare.ac: HVAC Quote Check, Heat Pump Rebates, Permit Rules, AC & Heater Prices",
+        "version": "1.11.0",
+        "websiteUrl": "https://compare.ac/ai-assistants",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://compare.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-25T20:00:08.452003Z",
+          "publishedAt": "2026-12-25T20:00:08.452003Z",
+          "updatedAt": "2026-12-25T20:00:08.452003Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.compare/air-conditioners",
+        "description": "HVAC quote check, rebates, repair costs, fuel calculators, contractor software & live AC prices.",
+        "title": "compare.ac: HVAC Quote Check, Heat Pump Rebates, Permit Rules, AC & Heater Prices",
+        "version": "1.12.0",
+        "websiteUrl": "https://compare.ac/ai-assistants",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://compare.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-26T00:05:13.896857Z",
+          "publishedAt": "2026-12-26T00:05:13.896857Z",
+          "updatedAt": "2026-12-26T00:05:13.896857Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.compare/air-conditioners",
+        "description": "42 HVAC tools: quote check, 2027 rebates, match quiz, heat pumps, diesel heaters & live AC prices.",
+        "title": "compare.ac: HVAC Quote Check, 2027 Rebates, Central & Diesel Heaters, AC Prices",
+        "version": "1.13.0",
+        "websiteUrl": "https://compare.ac/ai-assistants",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://compare.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-26T06:14:03.28058Z",
+          "publishedAt": "2026-12-26T06:14:03.28058Z",
+          "updatedAt": "2026-12-26T06:14:03.28058Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.compare/air-conditioners",
         "description": "US AC, heat pump (BTU/SEER2/5F), space heater, purifier & dehumidifier live prices & open data.",
         "title": "compare.ac: US Air Conditioner, Heat Pump, Heater & Air-Quality Prices and Open Dataset",
         "version": "1.2.0",
@@ -205,7 +305,32 @@
           "statusChangedAt": "2026-12-25T09:30:11.615748Z",
           "publishedAt": "2026-12-25T09:30:11.615748Z",
           "updatedAt": "2026-12-25T09:30:11.615748Z",
-          "isLatest": true
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.compare/air-conditioners",
+        "description": "Is an HVAC quote fair? Heat pump rebates and permit rules by state, live AC & heater prices.",
+        "title": "compare.ac: HVAC Quote Check, Heat Pump Rebates, Permit Rules, AC & Heater Prices",
+        "version": "1.9.0",
+        "websiteUrl": "https://compare.ac/ai-assistants",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://compare.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-25T12:52:21.035685Z",
+          "publishedAt": "2026-12-25T12:52:21.035685Z",
+          "updatedAt": "2026-12-25T12:52:21.035685Z",
+          "isLatest": false
         }
       }
     },
@@ -347,6 +472,60 @@
           "statusChangedAt": "2026-11-05T23:35:33.188176Z",
           "publishedAt": "2026-11-05T23:35:33.188176Z",
           "updatedAt": "2026-11-05T23:35:33.188176Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/clinical-evidence",
+        "description": "What AI did for each drug in human trials, with its source, trial status and posted results.",
+        "title": "NewScience",
+        "version": "1.0.0",
+        "websiteUrl": "https://newscience.ac",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-26T08:00:26.67532Z",
+          "publishedAt": "2026-12-26T08:00:26.67532Z",
+          "updatedAt": "2026-12-26T08:00:26.67532Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/clinical-evidence",
+        "description": "What AI did for each drug in human trials, with source quotes, ClinicalTrials.gov and FDA records.",
+        "title": "NewScience",
+        "repository": {
+          "url": "https://github.com/founden-bot/ai-designed-drugs-clinical-evidence",
+          "source": "github"
+        },
+        "version": "1.0.1",
+        "websiteUrl": "https://newscience.ac",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-26T08:40:42.408172Z",
+          "publishedAt": "2026-12-26T08:40:42.408172Z",
+          "updatedAt": "2026-12-26T08:40:42.408172Z",
           "isLatest": true
         }
       }
@@ -1610,6 +1789,66 @@
           "statusChangedAt": "2026-12-14T10:28:56.373601Z",
           "publishedAt": "2026-12-14T10:28:56.373601Z",
           "updatedAt": "2026-12-14T10:28:56.373601Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ae.brainy/brainy-48",
+        "description": "Custom, model-agnostic AI automation. Free 48h diagnosis, receipts-to-Excel.",
+        "version": "0.4.1",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://48.brainy.ae/mcp"
+          }
+        ],
+        "_meta": {
+          "io.modelcontextprotocol.registry/publisher-provided": {
+            "tools": [
+              "list_automations",
+              "estimate_diagnosis",
+              "request_free_diagnosis",
+              "quote_automations",
+              "receipts_to_spreadsheet_free",
+              "compare_ai_seat_costs"
+            ]
+          }
+        }
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-26T07:05:16.256179Z",
+          "publishedAt": "2026-12-26T07:05:16.256179Z",
+          "updatedAt": "2026-12-26T07:05:16.256179Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ae.brainy/chef-recipes",
+        "description": "Search and read published recipes, ingredients, steps and cooking times.",
+        "title": "Brainy Chef Recipes",
+        "version": "1.0.0",
+        "websiteUrl": "https://chef.brainy.ae/ai-assistants",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://chef.brainy.ae/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-25T10:46:14.225952Z",
+          "publishedAt": "2026-12-25T10:46:14.225952Z",
+          "updatedAt": "2026-12-25T10:46:14.225952Z",
           "isLatest": true
         }
       }
@@ -2103,6 +2342,31 @@
           "statusChangedAt": "2026-12-16T07:27:20.187278Z",
           "publishedAt": "2026-12-16T07:27:20.187278Z",
           "updatedAt": "2026-12-16T07:27:20.187278Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ae.lipslay/concierge",
+        "description": "Browse UAE home salon, luxury spa, Moroccan bath & massage AED packages and booking links.",
+        "title": "Lipslay UAE Home Salon, Spa & Massage Concierge",
+        "version": "1.0.0",
+        "websiteUrl": "https://lipslay.ae",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://lipslay.ae/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-25T12:27:14.361968Z",
+          "publishedAt": "2026-12-25T12:27:14.361968Z",
+          "updatedAt": "2026-12-25T12:27:14.361968Z",
           "isLatest": true
         }
       }
@@ -2768,338 +3032,6 @@
           "statusChangedAt": "2026-12-23T21:13:44.343169Z",
           "publishedAt": "2026-12-23T21:13:44.343169Z",
           "updatedAt": "2026-12-23T21:13:44.343169Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "aero.vibe/vibe-talk",
-        "description": "Ask about live airport delays, weather and route constraints. Vibe subscriber sign-in via OAuth.",
-        "title": "Talk to Vibe",
-        "version": "1.0.0",
-        "websiteUrl": "https://vibe.aero/ai",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://vibe.aero/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-19T18:34:17.795808Z",
-          "publishedAt": "2026-12-19T18:34:17.795808Z",
-          "updatedAt": "2026-12-19T18:34:17.795808Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "aero.vibe/vibe-talk",
-        "description": "Track flights and analyze airport delays, weather, EDCTs, fleets and reroutes. Vibe OAuth sign-in.",
-        "title": "Talk to Vibe",
-        "version": "1.0.1",
-        "websiteUrl": "https://vibe.aero/ai",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://vibe.aero/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-19T18:38:05.052766Z",
-          "publishedAt": "2026-12-19T18:38:05.052766Z",
-          "updatedAt": "2026-12-19T18:38:05.052766Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "africa.divisi/divisi",
-        "description": "Farm, trade and learn together: what to plant and when, what ails a crop, prices near you.",
-        "title": "Divisi",
-        "version": "26.11.20.1",
-        "websiteUrl": "https://divisi.africa/connect-ai/",
-        "icons": [
-          {
-            "src": "https://divisi.africa/static/assets/images/favicon/android-chrome-512x512.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "512x512"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://divisi.africa/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-11-20T12:20:32.85826Z",
-          "publishedAt": "2026-11-20T12:20:32.85826Z",
-          "updatedAt": "2026-11-20T12:20:32.85826Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "africa.divisi/divisi",
-        "description": "Your farm superpower: what to plant and when, what ails a crop, prices near you.",
-        "title": "Divisi",
-        "version": "26.12.6.1",
-        "websiteUrl": "https://divisi.africa/connect-ai/",
-        "icons": [
-          {
-            "src": "https://divisi.africa/static/assets/images/favicon/android-chrome-512x512.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "512x512"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://divisi.africa/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-06T18:11:09.558258Z",
-          "publishedAt": "2026-12-06T18:11:09.558258Z",
-          "updatedAt": "2026-12-06T18:11:09.558258Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "africa.lomi/mcp",
-        "description": "lomi. payments. https://mcp.lomi.africa/mcp and guest https://mcp.lomi.africa/mcp/guest",
-        "title": "lomi.",
-        "version": "1.0.0",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mcp.lomi.africa/mcp"
-          },
-          {
-            "type": "streamable-http",
-            "url": "https://mcp.lomi.africa/mcp/guest"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-11-04T11:43:02.854662Z",
-          "publishedAt": "2026-11-04T11:43:02.854662Z",
-          "updatedAt": "2026-11-04T11:43:02.854662Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "africa.startuplist/mcp",
-        "description": "Research African startups, investors and funding rounds, with source links on every record.",
-        "title": "StartupList Africa",
-        "version": "1.0.0",
-        "websiteUrl": "https://docs.startuplist.africa/#description/mcp-quickstart",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mcp.startuplist.africa"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-11-14T06:19:45.171442Z",
-          "publishedAt": "2026-11-14T06:19:45.171442Z",
-          "updatedAt": "2026-11-14T06:19:45.171442Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "africa.transfersco/fares",
-        "description": "Fixed all-in prices for transfers, chauffeur, car hire and tours across Africa, with a booking link.",
-        "title": "TransfersCO Fares",
-        "version": "1.2.0",
-        "websiteUrl": "https://www.transfersco.africa/developers",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://www.transfersco.africa/v1/mcp/public"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-07T08:27:08.015765Z",
-          "publishedAt": "2026-12-07T08:27:08.015765Z",
-          "updatedAt": "2026-12-07T08:27:08.015765Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "africa.transfersco/fares",
-        "description": "Fixed all-in transfer and chauffeur prices worldwide, plus car hire and tours, with a booking link.",
-        "title": "TransfersCO Fares",
-        "version": "1.3.0",
-        "websiteUrl": "https://www.transfersco.africa/developers",
-        "icons": [
-          {
-            "src": "https://www.transfersco.africa/icon-192.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "192x192"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://www.transfersco.africa/v1/mcp/public"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-18T13:24:15.019117Z",
-          "publishedAt": "2026-12-18T13:24:15.019117Z",
-          "updatedAt": "2026-12-18T13:24:15.019117Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "africa.transfersco/transfers",
-        "description": "Quote and book airport transfers and hourly chauffeur hire across 54 African countries.",
-        "title": "TransfersCO Transfers",
-        "version": "1.1.0",
-        "websiteUrl": "https://www.transfersco.africa/developers",
-        "icons": [
-          {
-            "src": "https://www.transfersco.africa/icon-192.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "192x192"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://www.transfersco.africa/v1/mcp",
-            "headers": [
-              {
-                "description": "Bearer key issued by TransfersCO. Request one at https://www.transfersco.africa/developers.",
-                "isRequired": true,
-                "value": "Bearer {agent_key}",
-                "isSecret": true,
-                "variables": {
-                  "agent_key": {
-                    "description": "Your TransfersCO agent API key.",
-                    "isRequired": true,
-                    "format": "string",
-                    "isSecret": true
-                  }
-                },
-                "name": "Authorization"
-              }
-            ]
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-07T08:27:09.156401Z",
-          "publishedAt": "2026-12-07T08:27:09.156401Z",
-          "updatedAt": "2026-12-07T08:27:09.156401Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "africa.transfersco/transfers",
-        "description": "Quote and book airport transfers and hourly chauffeur hire worldwide, deepest across Africa.",
-        "title": "TransfersCO Transfers",
-        "version": "1.2.0",
-        "websiteUrl": "https://www.transfersco.africa/developers",
-        "icons": [
-          {
-            "src": "https://www.transfersco.africa/icon-192.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "192x192"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://www.transfersco.africa/v1/mcp",
-            "headers": [
-              {
-                "description": "Bearer key issued by TransfersCO. Request one at https://www.transfersco.africa/developers.",
-                "isRequired": true,
-                "value": "Bearer {agent_key}",
-                "isSecret": true,
-                "variables": {
-                  "agent_key": {
-                    "description": "Your TransfersCO agent API key.",
-                    "isRequired": true,
-                    "format": "string",
-                    "isSecret": true
-                  }
-                },
-                "name": "Authorization"
-              }
-            ]
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-18T13:24:15.822431Z",
-          "publishedAt": "2026-12-18T13:24:15.822431Z",
-          "updatedAt": "2026-12-18T13:24:15.822431Z",
           "isLatest": true
         }
       }
