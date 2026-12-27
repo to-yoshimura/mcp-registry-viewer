@@ -180,6 +180,31 @@
           "statusChangedAt": "2026-12-26T06:14:03.28058Z",
           "publishedAt": "2026-12-26T06:14:03.28058Z",
           "updatedAt": "2026-12-26T06:14:03.28058Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.compare/air-conditioners",
+        "description": "43 HVAC tools: quote check, 2027 rebates, match quiz, heat pumps, diesel heaters & live AC prices.",
+        "title": "compare.ac: HVAC Quote Check, 2027 Rebates, Central & Diesel Heaters, AC Prices",
+        "version": "1.14.0",
+        "websiteUrl": "https://compare.ac/ai-assistants",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://compare.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-26T16:26:22.018494Z",
+          "publishedAt": "2026-12-26T16:26:22.018494Z",
+          "updatedAt": "2026-12-26T16:26:22.018494Z",
           "isLatest": true
         }
       }
@@ -479,6 +504,64 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/biotech-catalyst-calendar",
+        "description": "2027 biotech catalysts: JPM Healthcare schedule, 295 expected trial readouts, 82 FDA PDUFA dates.",
+        "title": "Biotech Catalyst Calendar 2027 & JPM Healthcare",
+        "repository": {
+          "url": "https://github.com/founden-bot/expected-trial-results-2027",
+          "source": "github"
+        },
+        "version": "1.0.0",
+        "websiteUrl": "https://newscience.ac/biotech-catalyst-calendar",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-26T22:37:17.968072Z",
+          "publishedAt": "2026-12-26T22:37:17.968072Z",
+          "updatedAt": "2026-12-26T22:37:17.968072Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/biotech-catalyst-calendar",
+        "description": "2027 biotech catalysts: JPM Healthcare talks, expected trial results and FDA decision dates.",
+        "title": "Biotech Catalyst Calendar 2027 & JPM Healthcare",
+        "repository": {
+          "url": "https://github.com/founden-bot/expected-trial-results-2027",
+          "source": "github"
+        },
+        "version": "1.0.1",
+        "websiteUrl": "https://newscience.ac/biotech-catalyst-calendar",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-27T08:05:54.788232Z",
+          "publishedAt": "2026-12-27T08:05:54.788232Z",
+          "updatedAt": "2026-12-27T08:05:54.788232Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "ac.newscience/clinical-evidence",
         "description": "What AI did for each drug in human trials, with its source, trial status and posted results.",
         "title": "NewScience",
@@ -526,6 +609,209 @@
           "statusChangedAt": "2026-12-26T08:40:42.408172Z",
           "publishedAt": "2026-12-26T08:40:42.408172Z",
           "updatedAt": "2026-12-26T08:40:42.408172Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/clinical-evidence",
+        "description": "Primary-source AI drug trials, 177 target comparisons & 50 Europe PMC audits (11 read-only tools).",
+        "title": "NewScience",
+        "repository": {
+          "url": "https://github.com/founden-bot/ai-designed-drugs-clinical-evidence",
+          "source": "github"
+        },
+        "version": "1.1.0",
+        "websiteUrl": "https://newscience.ac/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-26T10:07:46.023307Z",
+          "publishedAt": "2026-12-26T10:07:46.023307Z",
+          "updatedAt": "2026-12-26T10:07:46.023307Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/clinical-evidence",
+        "description": "AI drug trials with source quotes, FDA decision dates, rival drugs per target. 12 read-only tools.",
+        "title": "NewScience",
+        "repository": {
+          "url": "https://github.com/founden-bot/ai-designed-drugs-clinical-evidence",
+          "source": "github"
+        },
+        "version": "1.2.0",
+        "websiteUrl": "https://newscience.ac/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-26T17:23:35.383413Z",
+          "publishedAt": "2026-12-26T17:23:35.383413Z",
+          "updatedAt": "2026-12-26T17:23:35.383413Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/clinical-evidence",
+        "description": "AI drug trials with source quotes, FDA decision dates and refusal letters. 13 read-only tools.",
+        "title": "NewScience",
+        "repository": {
+          "url": "https://github.com/founden-bot/ai-designed-drugs-clinical-evidence",
+          "source": "github"
+        },
+        "version": "1.3.0",
+        "websiteUrl": "https://newscience.ac/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-26T18:58:48.322275Z",
+          "publishedAt": "2026-12-26T18:58:48.322275Z",
+          "updatedAt": "2026-12-26T18:58:48.322275Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/clinical-evidence",
+        "description": "Look up any drug, biotech ticker or trial: results, FDA dates and refusals, sourced. 15 tools.",
+        "title": "NewScience",
+        "repository": {
+          "url": "https://github.com/founden-bot/ai-designed-drugs-clinical-evidence",
+          "source": "github"
+        },
+        "version": "1.4.0",
+        "websiteUrl": "https://newscience.ac/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-27T08:05:54.662632Z",
+          "publishedAt": "2026-12-27T08:05:54.662632Z",
+          "updatedAt": "2026-12-27T08:05:54.662632Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/clinical-trial-readouts",
+        "description": "306 announced human clinical trial results across 169 drugs, with each source's exact sentence.",
+        "title": "Clinical trial readouts (306 results, 169 drugs)",
+        "repository": {
+          "url": "https://github.com/founden-bot/clinical-trial-readouts",
+          "source": "github"
+        },
+        "version": "1.0.0",
+        "websiteUrl": "https://newscience.ac/trial-results",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-26T21:31:29.911106Z",
+          "publishedAt": "2026-12-26T21:31:29.911106Z",
+          "updatedAt": "2026-12-26T21:31:29.911106Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/fda-complete-response-letters",
+        "description": "Why the FDA refused a drug: its complete response letters by drug, in the FDA's own sentences.",
+        "title": "FDA refusal letters (complete response letters)",
+        "repository": {
+          "url": "https://github.com/founden-bot/fda-complete-response-letters",
+          "source": "github"
+        },
+        "version": "1.0.0",
+        "websiteUrl": "https://newscience.ac/complete-response-letters",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/fda-letters"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-26T18:58:48.15913Z",
+          "publishedAt": "2026-12-26T18:58:48.15913Z",
+          "updatedAt": "2026-12-26T18:58:48.15913Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/pdufa-calendar",
+        "description": "When the FDA decides on each drug (PDUFA dates), with the company's own sentence and source.",
+        "title": "FDA decision dates (PDUFA calendar)",
+        "repository": {
+          "url": "https://github.com/founden-bot/pdufa-calendar",
+          "source": "github"
+        },
+        "version": "1.0.0",
+        "websiteUrl": "https://newscience.ac/pdufa-calendar",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/fda-dates"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-26T17:23:35.186059Z",
+          "publishedAt": "2026-12-26T17:23:35.186059Z",
+          "updatedAt": "2026-12-26T17:23:35.186059Z",
           "isLatest": true
         }
       }
@@ -2374,6 +2660,40 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ae.menoosh/menoosh",
+        "description": "Restaurant management: menus, orders, tables, staff, inventory and accounting, in your chat.",
+        "title": "Menoosh",
+        "version": "1.0.0",
+        "websiteUrl": "https://menoosh.ae/mcp/docs",
+        "icons": [
+          {
+            "src": "https://menoosh.ae/static/menu/favicon-512.png",
+            "mimeType": "image/png",
+            "sizes": [
+              "512x512"
+            ]
+          }
+        ],
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://menoosh.ae/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-27T05:01:22.99726Z",
+          "publishedAt": "2026-12-27T05:01:22.99726Z",
+          "updatedAt": "2026-12-27T05:01:22.99726Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "ae.mrk/dubai-property",
         "description": "Dubai real estate data: 2,400+ projects, developers, communities, purchase costs and Golden Visa.",
         "title": "MRK Dubai Property",
@@ -2652,387 +2972,6 @@
           "publishedAt": "2026-09-29T20:37:54.5633Z",
           "updatedAt": "2026-09-29T20:37:54.5633Z",
           "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.projectory/mcp",
-        "description": "Find UAE off-plan developments, registered residential sales and research reports.",
-        "title": "Projectory",
-        "version": "0.7.0",
-        "websiteUrl": "https://projectory.ae/mcp/",
-        "icons": [
-          {
-            "src": "https://projectory.ae/apple-touch-icon.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "180x180"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mcp.projectory.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-11-02T16:40:13.966873Z",
-          "publishedAt": "2026-11-02T16:40:13.966873Z",
-          "updatedAt": "2026-11-02T16:40:13.966873Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.projectory/mcp",
-        "description": "Find UAE off-plan developments and published property market research.",
-        "title": "Projectory",
-        "version": "0.8.0",
-        "websiteUrl": "https://projectory.ae/mcp/",
-        "icons": [
-          {
-            "src": "https://projectory.ae/apple-touch-icon.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "180x180"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mcp.projectory.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-14T19:18:10.447899Z",
-          "publishedAt": "2026-12-14T19:18:10.447899Z",
-          "updatedAt": "2026-12-14T19:18:10.447899Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.propick/propick",
-        "description": "Manage your real-estate stock on Propick (Dubai): bulk listing sync, lookups and run reports.",
-        "title": "Propick Integration MCP",
-        "version": "1.0.0",
-        "websiteUrl": "https://propick.ae",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://propick.ae/mcp",
-            "headers": [
-              {
-                "description": "Bearer <integration key> (ppk_live_...) issued in the Propick cabinet when creating an import channel",
-                "isRequired": true,
-                "isSecret": true,
-                "name": "Authorization"
-              }
-            ]
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-08-25T11:16:56.879334Z",
-          "publishedAt": "2026-08-25T11:16:56.879334Z",
-          "updatedAt": "2026-08-25T11:16:56.879334Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.waggle/fenlight",
-        "description": "Google search results, forum threads, local and shopping data, keyword ideas, AI answer tracking.",
-        "title": "Fenlight",
-        "version": "0.3.0",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://fenlight.waggle.ae/mcp",
-            "headers": [
-              {
-                "description": "Your Vera API key as a Bearer token. Create a key, with 3,000 free credits, at vera.waggle.ae.",
-                "isRequired": true,
-                "isSecret": true,
-                "placeholder": "Bearer vera_live_...",
-                "name": "Authorization"
-              }
-            ]
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-16T04:35:48.176825Z",
-          "publishedAt": "2026-10-16T04:35:48.176825Z",
-          "updatedAt": "2026-10-16T04:35:48.176825Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.waggle/vera",
-        "description": "Scrape, search and extract the public web. 3,000 free credits at https://vera.waggle.ae/signup",
-        "title": "Vera",
-        "version": "0.1.0",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://vera.waggle.ae/v1/mcp",
-            "headers": [
-              {
-                "description": "Your Vera API key as a Bearer token. Create a key, with 3,000 free credits, at https://vera.waggle.ae/signup.",
-                "isRequired": true,
-                "isSecret": true,
-                "placeholder": "Bearer vera_live_...",
-                "name": "Authorization"
-              }
-            ]
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-20T08:03:33.116792Z",
-          "publishedAt": "2026-10-20T08:03:33.116792Z",
-          "updatedAt": "2026-10-20T08:03:33.116792Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.waggle/vera",
-        "description": "Scrape, search and extract the public web. 3,000 free credits at https://vera.waggle.ae/signup",
-        "title": "Vera",
-        "version": "0.2.0",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://vera.waggle.ae/v1/mcp",
-            "headers": [
-              {
-                "description": "Your Vera API key as a Bearer token. Create a key, with 3,000 free credits, at https://vera.waggle.ae/signup.",
-                "isRequired": true,
-                "isSecret": true,
-                "placeholder": "Bearer vera_live_...",
-                "name": "Authorization"
-              }
-            ]
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-21T08:17:47.171381Z",
-          "publishedAt": "2026-10-21T08:17:47.171381Z",
-          "updatedAt": "2026-10-21T08:17:47.171381Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.wevalue/wevalue-ai",
-        "description": "Indicative UAE property valuations, value ranges, price per sqft and comparable sales.",
-        "title": "WeValue AI",
-        "version": "1.0.0",
-        "websiteUrl": "https://www.wevalueuae.ae/",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://wevalue-prod-8cac80b53987.herokuapp.com/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-19T09:15:37.043708Z",
-          "publishedAt": "2026-12-19T09:15:37.043708Z",
-          "updatedAt": "2026-12-19T09:15:37.043708Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "aero.avioverse/library",
-        "description": "EASA regulations with AMC and GM, and EASA definitions, read-only, each with its page to cite",
-        "title": "Avioverse EASA library",
-        "version": "1.0.0",
-        "websiteUrl": "https://avioverse.aero/regulations",
-        "icons": [
-          {
-            "src": "https://avioverse.aero/icon.svg",
-            "mimeType": "image/svg+xml",
-            "sizes": [
-              "any"
-            ]
-          },
-          {
-            "src": "https://avioverse.aero/apple-icon.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "180x180"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://avioverse.aero/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "deprecated",
-          "statusChangedAt": "2026-12-02T08:55:21.131641Z",
-          "statusMessage": "Moved to https://mcp.avioverse.aero/mcp (Avioverse Pro)",
-          "publishedAt": "2026-11-22T16:11:46.424862Z",
-          "updatedAt": "2026-12-02T08:55:21.131641Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "aero.avioverse/library",
-        "description": "EASA, FAA and EMAR rules, ADs, SIBs, TCDS and service difficulty reports; read-only; Avioverse Pro",
-        "title": "Avioverse",
-        "version": "2.0.0",
-        "websiteUrl": "https://avioverse.aero/docs/claude-and-chatgpt",
-        "icons": [
-          {
-            "src": "https://avioverse.aero/icon.svg",
-            "mimeType": "image/svg+xml",
-            "sizes": [
-              "any"
-            ]
-          },
-          {
-            "src": "https://avioverse.aero/apple-icon.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "180x180"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mcp.avioverse.aero/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-02T08:55:11.240208Z",
-          "publishedAt": "2026-12-02T08:55:11.240208Z",
-          "updatedAt": "2026-12-02T08:55:11.240208Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "aero.events/events",
-        "description": "Find aviation events: airshows, fly-ins, workshops and club meets. Public and read-only.",
-        "title": "Events.Aero",
-        "version": "1.0.0",
-        "websiteUrl": "https://events.aero",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://events.aero/mcp/events"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-09T21:06:19.122059Z",
-          "publishedAt": "2026-10-09T21:06:19.122059Z",
-          "updatedAt": "2026-10-09T21:06:19.122059Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "aero.nerd/data",
-        "description": "Aviation data for AI agents: decoded worldwide NOTAMs, airports, weather and flight times",
-        "title": "NERD.aero Data",
-        "version": "2.3.0",
-        "websiteUrl": "https://data.nerd.aero/",
-        "icons": [
-          {
-            "src": "https://data.nerd.aero/share/icon-512.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "512x512"
-            ]
-          },
-          {
-            "src": "https://data.nerd.aero/share/favicon.svg",
-            "mimeType": "image/svg+xml",
-            "sizes": [
-              "any"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://data.nerd.aero/mcp",
-            "headers": [
-              {
-                "description": "Optional when using OAuth 2.1 sign-in (Sign in with NERD.aero via /.well-known/oauth-protected-resource). For static API-key clients, pass Bearer <API key>.",
-                "isSecret": true,
-                "name": "Authorization"
-              }
-            ]
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-23T21:13:44.343169Z",
-          "publishedAt": "2026-12-23T21:13:44.343169Z",
-          "updatedAt": "2026-12-23T21:13:44.343169Z",
-          "isLatest": true
         }
       }
     }
