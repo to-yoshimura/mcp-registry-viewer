@@ -504,6 +504,35 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/biotech-acquisitions-2026",
+        "description": "Who bought which drug company in 2026, for how much and how far its drug was (biotech M&A).",
+        "title": "Biotech acquisitions of 2026",
+        "repository": {
+          "url": "https://github.com/founden-bot/biotech-acquisitions-2026",
+          "source": "github"
+        },
+        "version": "1.0.0",
+        "websiteUrl": "https://newscience.ac/biotech-acquisitions-2026",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/biotech-acquisitions"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-27T16:33:40.215703Z",
+          "publishedAt": "2026-12-27T16:33:40.215703Z",
+          "updatedAt": "2026-12-27T16:33:40.215703Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "ac.newscience/biotech-catalyst-calendar",
         "description": "2027 biotech catalysts: JPM Healthcare schedule, 295 expected trial readouts, 82 FDA PDUFA dates.",
         "title": "Biotech Catalyst Calendar 2027 & JPM Healthcare",
@@ -555,6 +584,93 @@
           "statusChangedAt": "2026-12-27T08:05:54.788232Z",
           "publishedAt": "2026-12-27T08:05:54.788232Z",
           "updatedAt": "2026-12-27T08:05:54.788232Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/biotech-licensing-deals-2026",
+        "description": "Who licensed which drug in 2026, the upfront payment, the phase and the source (from $50 million).",
+        "title": "Drug licensing deals of 2026",
+        "repository": {
+          "url": "https://github.com/founden-bot/biotech-licensing-deals-2026",
+          "source": "github"
+        },
+        "version": "1.0.0",
+        "websiteUrl": "https://newscience.ac/biotech-licensing-deals-2026",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/licensing-deals"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-28T09:08:02.270065Z",
+          "publishedAt": "2026-12-28T09:08:02.270065Z",
+          "updatedAt": "2026-12-28T09:08:02.270065Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/biotech-stock-screener",
+        "description": "Listed biotechs by next FDA date or trial result, how long the cash lasts, and Nasdaq warnings.",
+        "title": "Biotech stock screener: FDA dates, trial results, cash",
+        "repository": {
+          "url": "https://github.com/founden-bot/biotech-stock-screener",
+          "source": "github"
+        },
+        "version": "1.0.0",
+        "websiteUrl": "https://newscience.ac/biotech-stock-screener",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/biotech-stock-screener"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-27T21:50:43.962242Z",
+          "publishedAt": "2026-12-27T21:50:43.962242Z",
+          "updatedAt": "2026-12-27T21:50:43.962242Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/biotech-watchlist",
+        "description": "FDA dates, trial results, late trials and talks ahead for a whole list of biotech tickers.",
+        "title": "Biotech watchlist: what is coming for your companies",
+        "repository": {
+          "url": "https://github.com/founden-bot/ai-designed-drugs-clinical-evidence",
+          "source": "github"
+        },
+        "version": "1.0.0",
+        "websiteUrl": "https://newscience.ac/biotech-watchlist",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/biotech-watchlist"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-27T16:33:39.804402Z",
+          "publishedAt": "2026-12-27T16:33:39.804402Z",
+          "updatedAt": "2026-12-27T16:33:39.804402Z",
           "isLatest": true
         }
       }
@@ -725,6 +841,180 @@
           "statusChangedAt": "2026-12-27T08:05:54.662632Z",
           "publishedAt": "2026-12-27T08:05:54.662632Z",
           "updatedAt": "2026-12-27T08:05:54.662632Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/clinical-evidence",
+        "description": "Look up any drug, biotech ticker or trial: results, delays, FDA dates and refusals, sourced.",
+        "title": "NewScience",
+        "repository": {
+          "url": "https://github.com/founden-bot/ai-designed-drugs-clinical-evidence",
+          "source": "github"
+        },
+        "version": "1.5.0",
+        "websiteUrl": "https://newscience.ac/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-27T12:36:52.453171Z",
+          "publishedAt": "2026-12-27T12:36:52.453171Z",
+          "updatedAt": "2026-12-27T12:36:52.453171Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/clinical-evidence",
+        "description": "Any drug, biotech or trial: results, delays, FDA dates, biotech M&A, J.P. Morgan 2027 talks.",
+        "title": "NewScience",
+        "repository": {
+          "url": "https://github.com/founden-bot/ai-designed-drugs-clinical-evidence",
+          "source": "github"
+        },
+        "version": "1.6.0",
+        "websiteUrl": "https://newscience.ac/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-27T16:33:39.612926Z",
+          "publishedAt": "2026-12-27T16:33:39.612926Z",
+          "updatedAt": "2026-12-27T16:33:39.612926Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/clinical-evidence",
+        "description": "Any drug, biotech or trial: FDA dates, results, delays, cash runway, M&A, J.P. Morgan 2027 talks.",
+        "title": "NewScience: biotech FDA dates, trial results, M&A, JPM 2027",
+        "repository": {
+          "url": "https://github.com/founden-bot/ai-designed-drugs-clinical-evidence",
+          "source": "github"
+        },
+        "version": "1.7.0",
+        "websiteUrl": "https://newscience.ac/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-27T17:35:37.108196Z",
+          "publishedAt": "2026-12-27T17:35:37.108196Z",
+          "updatedAt": "2026-12-27T17:35:37.108196Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/clinical-evidence",
+        "description": "Any drug, biotech or trial: FDA dates, results, failures, delays, cash, M&A, J.P. Morgan 2027 talks.",
+        "title": "NewScience: biotech FDA dates, trial results, M&A, JPM 2027",
+        "repository": {
+          "url": "https://github.com/founden-bot/ai-designed-drugs-clinical-evidence",
+          "source": "github"
+        },
+        "version": "1.8.0",
+        "websiteUrl": "https://newscience.ac/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-27T21:50:43.261552Z",
+          "publishedAt": "2026-12-27T21:50:43.261552Z",
+          "updatedAt": "2026-12-27T21:50:43.261552Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/clinical-evidence",
+        "description": "Any drug, biotech or trial: FDA dates, results, failures, delays, cash, M&A, J.P. Morgan 2027 talks.",
+        "title": "NewScience: biotech FDA dates, trial results, M&A, JPM 2027",
+        "repository": {
+          "url": "https://github.com/founden-bot/ai-designed-drugs-clinical-evidence",
+          "source": "github"
+        },
+        "version": "1.9.0",
+        "websiteUrl": "https://newscience.ac/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-28T02:55:49.856555Z",
+          "publishedAt": "2026-12-28T02:55:49.856555Z",
+          "updatedAt": "2026-12-28T02:55:49.856555Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/clinical-trial-failures-2026",
+        "description": "Drug trials that missed their main goal in 2026, in the company's own words, and what comes next.",
+        "title": "Clinical trial failures of 2026",
+        "repository": {
+          "url": "https://github.com/founden-bot/clinical-trial-failures-2026",
+          "source": "github"
+        },
+        "version": "1.0.0",
+        "websiteUrl": "https://newscience.ac/failed-clinical-trials-2026",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/failed-trials"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-27T21:50:43.827217Z",
+          "publishedAt": "2026-12-27T21:50:43.827217Z",
+          "updatedAt": "2026-12-27T21:50:43.827217Z",
           "isLatest": true
         }
       }
@@ -761,6 +1051,35 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/drugs-in-development",
+        "description": "Every drug a company tests in people now, by disease: phase, company, trial numbers, what is next.",
+        "title": "Drugs in development by disease",
+        "repository": {
+          "url": "https://github.com/founden-bot/drugs-in-development",
+          "source": "github"
+        },
+        "version": "1.0.0",
+        "websiteUrl": "https://newscience.ac/drugs-in-development",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/drugs-in-development"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-28T02:55:50.744907Z",
+          "publishedAt": "2026-12-28T02:55:50.744907Z",
+          "updatedAt": "2026-12-28T02:55:50.744907Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "ac.newscience/fda-complete-response-letters",
         "description": "Why the FDA refused a drug: its complete response letters by drug, in the FDA's own sentences.",
         "title": "FDA refusal letters (complete response letters)",
@@ -790,6 +1109,35 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/jpm-healthcare-conference-2027",
+        "description": "Who speaks when at the J.P. Morgan Healthcare Conference 2027, from each company's announcement.",
+        "title": "J.P. Morgan Healthcare Conference 2027 schedule",
+        "repository": {
+          "url": "https://github.com/founden-bot/jpm-healthcare-conference-2027",
+          "source": "github"
+        },
+        "version": "1.0.0",
+        "websiteUrl": "https://newscience.ac/jpm-healthcare-conference-2027",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/jpm-2027"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-27T16:33:39.926027Z",
+          "publishedAt": "2026-12-27T16:33:39.926027Z",
+          "updatedAt": "2026-12-27T16:33:39.926027Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "ac.newscience/pdufa-calendar",
         "description": "When the FDA decides on each drug (PDUFA dates), with the company's own sentence and source.",
         "title": "FDA decision dates (PDUFA calendar)",
@@ -812,6 +1160,35 @@
           "statusChangedAt": "2026-12-26T17:23:35.186059Z",
           "publishedAt": "2026-12-26T17:23:35.186059Z",
           "updatedAt": "2026-12-26T17:23:35.186059Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/trial-delays",
+        "description": "Is a drug trial late, and does the company keep its dates? Phase 2 and 3 trials, by name or month.",
+        "title": "Clinical trial delays by company",
+        "repository": {
+          "url": "https://github.com/founden-bot/clinical-trial-delays",
+          "source": "github"
+        },
+        "version": "1.0.0",
+        "websiteUrl": "https://newscience.ac/trial-delays",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/trial-delays"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-27T12:36:52.250928Z",
+          "publishedAt": "2026-12-27T12:36:52.250928Z",
+          "updatedAt": "2026-12-27T12:36:52.250928Z",
           "isLatest": true
         }
       }
@@ -2561,417 +2938,6 @@
           "publishedAt": "2026-10-06T01:10:14.813856Z",
           "updatedAt": "2026-10-06T01:10:14.813856Z",
           "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.hirevana/hirevana",
-        "description": "Find vetted remote virtual assistants and real estate specialists, and post a job to hire free.",
-        "title": "HireVana - Hire Virtual Assistants & Remote Staff in the UAE and globally",
-        "version": "1.0.0",
-        "websiteUrl": "https://hirevana.ae",
-        "icons": [
-          {
-            "src": "https://app.hirevana.ae/favicon/apple-touch-icon-180.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "180x180"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://app.hirevana.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-15T23:47:08.028064Z",
-          "publishedAt": "2026-12-15T23:47:08.028064Z",
-          "updatedAt": "2026-12-15T23:47:08.028064Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.hirevana/hirevana",
-        "description": "Find vetted remote virtual assistants and real estate specialists, and post a job to hire free.",
-        "title": "HireVAna - Hire Virtual Assistants & Remote Staff in the UAE and globally",
-        "version": "1.0.1",
-        "websiteUrl": "https://hirevana.ae",
-        "icons": [
-          {
-            "src": "https://app.hirevana.ae/favicon/apple-touch-icon-180.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "180x180"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://app.hirevana.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-16T07:27:20.187278Z",
-          "publishedAt": "2026-12-16T07:27:20.187278Z",
-          "updatedAt": "2026-12-16T07:27:20.187278Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.lipslay/concierge",
-        "description": "Browse UAE home salon, luxury spa, Moroccan bath & massage AED packages and booking links.",
-        "title": "Lipslay UAE Home Salon, Spa & Massage Concierge",
-        "version": "1.0.0",
-        "websiteUrl": "https://lipslay.ae",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://lipslay.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-25T12:27:14.361968Z",
-          "publishedAt": "2026-12-25T12:27:14.361968Z",
-          "updatedAt": "2026-12-25T12:27:14.361968Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.menoosh/menoosh",
-        "description": "Restaurant management: menus, orders, tables, staff, inventory and accounting, in your chat.",
-        "title": "Menoosh",
-        "version": "1.0.0",
-        "websiteUrl": "https://menoosh.ae/mcp/docs",
-        "icons": [
-          {
-            "src": "https://menoosh.ae/static/menu/favicon-512.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "512x512"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://menoosh.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-27T05:01:22.99726Z",
-          "publishedAt": "2026-12-27T05:01:22.99726Z",
-          "updatedAt": "2026-12-27T05:01:22.99726Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.mrk/dubai-property",
-        "description": "Dubai real estate data: 2,400+ projects, developers, communities, purchase costs and Golden Visa.",
-        "title": "MRK Dubai Property",
-        "version": "1.0.0",
-        "websiteUrl": "https://mrk.ae",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mrk.ae/api/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-11-09T17:22:02.31281Z",
-          "publishedAt": "2026-11-09T17:22:02.31281Z",
-          "updatedAt": "2026-11-09T17:22:02.31281Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.mrk/dubai-property",
-        "description": "MRK Real Estate Brokers (RERA 17024): Dubai projects with photos, prices, developers and costs.",
-        "title": "MRK Real Estate Brokers",
-        "version": "1.0.2",
-        "websiteUrl": "https://mrk.ae",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mrk.ae/api/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-11T21:09:50.057753Z",
-          "publishedAt": "2026-12-11T21:09:50.057753Z",
-          "updatedAt": "2026-12-11T21:09:50.057753Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.nineloops/nineloops",
-        "description": "Your team's tasks, projects, docs, chat and time in nineloops, as you, under your workspace's rules.",
-        "title": "nineloops",
-        "version": "2.0.0",
-        "websiteUrl": "https://nineloops.ae/support/connect-ai-assistants",
-        "icons": [
-          {
-            "src": "https://nineloops.ae/icon-512.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "512x512"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mcp.nineloops.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-04T12:49:43.779105Z",
-          "publishedAt": "2026-12-04T12:49:43.779105Z",
-          "updatedAt": "2026-12-04T12:49:43.779105Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.ovation/properties",
-        "description": "Dubai off-plan projects: search, compare, exact bedroom prices, Metro insights, call requests.",
-        "title": "Ovation Properties",
-        "version": "0.1.1",
-        "websiteUrl": "https://ovation.ae",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mcp.ovation.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-09T07:37:55.341641Z",
-          "publishedAt": "2026-12-09T07:37:55.341641Z",
-          "updatedAt": "2026-12-09T07:37:55.341641Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.ovation/properties",
-        "description": "Dubai real estate by Ovation Properties: off-plan projects, prices, launches and guides.",
-        "title": "Ovation Properties",
-        "version": "0.2.0",
-        "websiteUrl": "https://ovation.ae",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mcp.ovation.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-18T05:51:54.232905Z",
-          "publishedAt": "2026-12-18T05:51:54.232905Z",
-          "updatedAt": "2026-12-18T05:51:54.232905Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.ovation/properties",
-        "description": "UAE off-plan projects by Ovation: Dubai, Abu Dhabi & Ras Al Khaimah. Free app, no sign-up.",
-        "title": "Ovation",
-        "version": "0.2.1",
-        "websiteUrl": "https://ovation.ae",
-        "icons": [
-          {
-            "src": "https://ovation.ae/wp-content/uploads/2026/10/cropped-icon-512-270x270.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "270x270"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mcp.ovation.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-23T18:57:17.700395Z",
-          "publishedAt": "2026-12-23T18:57:17.700395Z",
-          "updatedAt": "2026-12-23T18:57:17.700395Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.plantguide/dubai-gardening",
-        "description": "What to plant in Dubai each month, plant care in the heat, garden styles and Garden Care prices.",
-        "title": "Plant Guide: Dubai gardening research",
-        "version": "1.0.0",
-        "websiteUrl": "https://plantguide.ae/agents",
-        "icons": [
-          {
-            "src": "https://plantguide.ae/brand/plantguide-mark.svg",
-            "mimeType": "image/svg+xml",
-            "sizes": [
-              "any"
-            ]
-          },
-          {
-            "src": "https://plantguide.ae/icons/icon-512.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "512x512"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://plantguide.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-07T06:55:35.364125Z",
-          "publishedAt": "2026-10-07T06:55:35.364125Z",
-          "updatedAt": "2026-10-07T06:55:35.364125Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.plantguide/dubai-gardening",
-        "description": "What to plant in Dubai, indoor plants, plant care in the heat, garden styles and Garden Care prices.",
-        "title": "Plant Guide: Dubai gardening research",
-        "version": "1.1.0",
-        "websiteUrl": "https://plantguide.ae/agents",
-        "icons": [
-          {
-            "src": "https://plantguide.ae/brand/plantguide-mark.svg",
-            "mimeType": "image/svg+xml",
-            "sizes": [
-              "any"
-            ]
-          },
-          {
-            "src": "https://plantguide.ae/icons/icon-512.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "512x512"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://plantguide.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-07T08:44:40.122336Z",
-          "publishedAt": "2026-10-07T08:44:40.122336Z",
-          "updatedAt": "2026-10-07T08:44:40.122336Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.projectory/mcp",
-        "description": "Find UAE off-plan developments and registered residential sales.",
-        "title": "Projectory",
-        "version": "0.6.0",
-        "websiteUrl": "https://projectory.ae/mcp/",
-        "icons": [
-          {
-            "src": "https://projectory.ae/apple-touch-icon.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "180x180"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mcp.projectory.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-09-29T20:37:54.5633Z",
-          "publishedAt": "2026-09-29T20:37:54.5633Z",
-          "updatedAt": "2026-09-29T20:37:54.5633Z",
-          "isLatest": false
         }
       }
     }
