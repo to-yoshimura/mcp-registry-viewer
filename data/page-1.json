@@ -3,6 +3,40 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.anticheat/ocean-anticheat",
+        "description": "Look up scanned players, read risk scores, create and read Ocean PC scan pins, manage webhooks.",
+        "title": "Ocean Anti-Cheat",
+        "version": "1.0.0",
+        "websiteUrl": "https://anticheat.ac/docs/api/mcp",
+        "icons": [
+          {
+            "src": "https://anticheat.ac/icons/app-icon-512.png",
+            "mimeType": "image/png",
+            "sizes": [
+              "512x512"
+            ]
+          }
+        ],
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://api.anticheat.ac/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-28T20:48:16.858922Z",
+          "publishedAt": "2026-12-28T20:48:16.858922Z",
+          "updatedAt": "2026-12-28T20:48:16.858922Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "ac.colleague/meeting-polls",
         "description": "Create meeting polls, compare time zones, and share voting links. No account needed to start.",
         "title": "Colleague Meeting Polls",
@@ -591,6 +625,31 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/biotech-fund-holdings",
+        "description": "Which drug companies specialist biotech funds hold, bought and sold, from their Form 13F filings.",
+        "title": "What specialist biotech funds own",
+        "version": "1.0.0",
+        "websiteUrl": "https://newscience.ac/biotech-fund-holdings",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/fund-holdings"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-29T08:09:36.728428Z",
+          "publishedAt": "2026-12-29T08:09:36.728428Z",
+          "updatedAt": "2026-12-29T08:09:36.728428Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "ac.newscience/biotech-licensing-deals-2026",
         "description": "Who licensed which drug in 2026, the upfront payment, the phase and the source (from $50 million).",
         "title": "Drug licensing deals of 2026",
@@ -678,6 +737,31 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/biotechs-seeking-partners",
+        "description": "Biotechs that want a licensing partner or a buyer: the drug, its phase and their own words.",
+        "title": "Biotechs that look for a partner or a buyer",
+        "version": "1.0.0",
+        "websiteUrl": "https://newscience.ac/biotechs-seeking-partners",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/partner-seekers"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-29T08:09:36.547233Z",
+          "publishedAt": "2026-12-29T08:09:36.547233Z",
+          "updatedAt": "2026-12-29T08:09:36.547233Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "ac.newscience/clinical-evidence",
         "description": "What AI did for each drug in human trials, with its source, trial status and posted results.",
         "title": "NewScience",
@@ -755,6 +839,122 @@
           "publishedAt": "2026-12-26T10:07:46.023307Z",
           "updatedAt": "2026-12-26T10:07:46.023307Z",
           "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/clinical-evidence",
+        "description": "Trial results, PubMed papers, FDA dates, delays, company cash, deals and J.P. Morgan 2027 talks.",
+        "title": "NewScience clinical trial results, PubMed papers and FDA dates",
+        "repository": {
+          "url": "https://github.com/founden-bot/ai-designed-drugs-clinical-evidence",
+          "source": "github"
+        },
+        "version": "1.11.0",
+        "websiteUrl": "https://newscience.ac/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-28T11:45:05.574181Z",
+          "publishedAt": "2026-12-28T11:45:05.574181Z",
+          "updatedAt": "2026-12-28T11:45:05.574181Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/clinical-evidence",
+        "description": "Trial results, PubMed and NCT links, FDA dates, delays, company cash, deals and JPM 2027 talks.",
+        "title": "NewScience clinical trial results, PubMed papers and FDA dates",
+        "repository": {
+          "url": "https://github.com/founden-bot/ai-designed-drugs-clinical-evidence",
+          "source": "github"
+        },
+        "version": "1.12.0",
+        "websiteUrl": "https://newscience.ac/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-28T22:59:23.36217Z",
+          "publishedAt": "2026-12-28T22:59:23.36217Z",
+          "updatedAt": "2026-12-28T22:59:23.36217Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/clinical-evidence",
+        "description": "Trial results by group, PubMed citations, FDA dates, delays, company cash, deals and JPM 2027 talks.",
+        "title": "NewScience clinical trial results, PubMed papers and FDA dates",
+        "repository": {
+          "url": "https://github.com/founden-bot/ai-designed-drugs-clinical-evidence",
+          "source": "github"
+        },
+        "version": "1.13.0",
+        "websiteUrl": "https://newscience.ac/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-29T01:49:43.859951Z",
+          "publishedAt": "2026-12-29T01:49:43.859951Z",
+          "updatedAt": "2026-12-29T01:49:43.859951Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/clinical-evidence",
+        "description": "Trial results by group, PubMed citations, FDA dates, delays, company cash, deals and JPM agendas.",
+        "title": "NewScience clinical trial results, PubMed papers and FDA dates",
+        "repository": {
+          "url": "https://github.com/founden-bot/ai-designed-drugs-clinical-evidence",
+          "source": "github"
+        },
+        "version": "1.14.0",
+        "websiteUrl": "https://newscience.ac/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-29T07:26:48.208626Z",
+          "publishedAt": "2026-12-29T07:26:48.208626Z",
+          "updatedAt": "2026-12-29T07:26:48.208626Z",
+          "isLatest": true
         }
       }
     },
@@ -986,7 +1186,7 @@
           "statusChangedAt": "2026-12-28T02:55:49.856555Z",
           "publishedAt": "2026-12-28T02:55:49.856555Z",
           "updatedAt": "2026-12-28T02:55:49.856555Z",
-          "isLatest": true
+          "isLatest": false
         }
       }
     },
@@ -1015,6 +1215,31 @@
           "statusChangedAt": "2026-12-27T21:50:43.827217Z",
           "publishedAt": "2026-12-27T21:50:43.827217Z",
           "updatedAt": "2026-12-27T21:50:43.827217Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/clinical-trial-leads",
+        "description": "Company drug trials about to start or running late, by country and disease, for sites and suppliers.",
+        "title": "Clinical trial leads: trials that start soon or run late",
+        "version": "1.0.0",
+        "websiteUrl": "https://newscience.ac/clinical-trial-leads",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/trial-leads"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-29T08:09:36.896066Z",
+          "publishedAt": "2026-12-29T08:09:36.896066Z",
+          "updatedAt": "2026-12-29T08:09:36.896066Z",
           "isLatest": true
         }
       }
@@ -1080,6 +1305,35 @@
     {
       "server": {
         "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/expected-trial-results",
+        "description": "2027 trial readouts by drug, ticker or NCT number, with sources and primary completion dates.",
+        "title": "Trial results expected in 2027",
+        "repository": {
+          "url": "https://github.com/founden-bot/expected-trial-results-2027",
+          "source": "github"
+        },
+        "version": "1.1.0",
+        "websiteUrl": "https://newscience.ac/expected-trial-results",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/expected-results"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-28T11:45:05.391142Z",
+          "publishedAt": "2026-12-28T11:45:05.391142Z",
+          "updatedAt": "2026-12-28T11:45:05.391142Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
         "name": "ac.newscience/fda-complete-response-letters",
         "description": "Why the FDA refused a drug: its complete response letters by drug, in the FDA's own sentences.",
         "title": "FDA refusal letters (complete response letters)",
@@ -1131,6 +1385,122 @@
           "statusChangedAt": "2026-12-27T16:33:39.926027Z",
           "publishedAt": "2026-12-27T16:33:39.926027Z",
           "updatedAt": "2026-12-27T16:33:39.926027Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/jpm-healthcare-conference-2027",
+        "description": "JPM 2027 talks and side events in one editable agenda with overlap checks, CSV and calendar files.",
+        "title": "J.P. Morgan Healthcare Conference 2027 schedule",
+        "repository": {
+          "url": "https://github.com/founden-bot/jpm-healthcare-conference-2027",
+          "source": "github"
+        },
+        "version": "1.1.0",
+        "websiteUrl": "https://newscience.ac/jpm-healthcare-conference-2027",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/jpm-2027"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-29T07:26:48.012856Z",
+          "publishedAt": "2026-12-29T07:26:48.012856Z",
+          "updatedAt": "2026-12-29T07:26:48.012856Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/nct-to-pubmed",
+        "description": "Find PubMed papers, DOIs and registry results dates for clinical trials by NCT number.",
+        "title": "Clinical trial publications by NCT number",
+        "repository": {
+          "url": "https://github.com/founden-bot/clinical-trial-readouts",
+          "source": "github"
+        },
+        "version": "1.0.0",
+        "websiteUrl": "https://newscience.ac/nct-to-pubmed",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/trial-publications"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-28T11:45:05.23904Z",
+          "publishedAt": "2026-12-28T11:45:05.23904Z",
+          "updatedAt": "2026-12-28T11:45:05.23904Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/nct-to-pubmed",
+        "description": "Find papers by trial number or group PubMed IDs and DOIs by NCT number. Check results dates.",
+        "title": "Clinical trials and PubMed papers",
+        "repository": {
+          "url": "https://github.com/founden-bot/clinical-trial-readouts",
+          "source": "github"
+        },
+        "version": "1.1.0",
+        "websiteUrl": "https://newscience.ac/nct-to-pubmed",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/trial-publications"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-28T22:59:23.162106Z",
+          "publishedAt": "2026-12-28T22:59:23.162106Z",
+          "updatedAt": "2026-12-28T22:59:23.162106Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/nct-to-pubmed",
+        "description": "Match NCT numbers to PubMed papers or DOIs. Check trial results by group and recent citing papers.",
+        "title": "Clinical trials and PubMed papers",
+        "repository": {
+          "url": "https://github.com/founden-bot/clinical-trial-readouts",
+          "source": "github"
+        },
+        "version": "1.2.0",
+        "websiteUrl": "https://newscience.ac/nct-to-pubmed",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/trial-publications"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-29T01:49:43.689706Z",
+          "publishedAt": "2026-12-29T01:49:43.689706Z",
+          "updatedAt": "2026-12-29T01:49:43.689706Z",
           "isLatest": true
         }
       }
@@ -2563,381 +2933,6 @@
           "publishedAt": "2026-10-02T04:58:59.331523Z",
           "updatedAt": "2026-10-02T04:58:59.331523Z",
           "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.brainy/grocery-prices",
-        "description": "Source-backed UAE costs: groceries, schools, housing, transport, utilities, telecom and relocation",
-        "title": "Brainy Prices — UAE Cost of Living",
-        "version": "2.0.0",
-        "websiteUrl": "https://prices.brainy.ae/developers.html",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://prices.brainy.ae/mcp/v2"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-04T02:29:51.000704Z",
-          "publishedAt": "2026-10-04T02:29:51.000704Z",
-          "updatedAt": "2026-10-04T02:29:51.000704Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.datadubai/dubai-real-estate",
-        "description": "Dubai property prices, AED/sqft, sales, rents, yields and projects from DLD registered transactions.",
-        "title": "Dubai Data — Dubai real estate statistics",
-        "repository": {
-          "url": "https://github.com/datadubai/dubai-real-estate-dld",
-          "source": "github"
-        },
-        "version": "1.1.0",
-        "websiteUrl": "https://datadubai.ae/mcp/",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mcp.datadubai.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-09-30T08:30:47.911063Z",
-          "publishedAt": "2026-09-30T08:30:47.911063Z",
-          "updatedAt": "2026-09-30T08:30:47.911063Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.datadubai/dubai-real-estate",
-        "description": "Dubai property prices, AED/sqft, sales, rents, yields and projects from DLD registered transactions.",
-        "title": "Data Dubai — Dubai real estate statistics",
-        "repository": {
-          "url": "https://github.com/datadubai/dubai-real-estate-dld",
-          "source": "github"
-        },
-        "version": "1.1.1",
-        "websiteUrl": "https://datadubai.ae/mcp/",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mcp.datadubai.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-11-26T08:41:38.568168Z",
-          "publishedAt": "2026-11-26T08:41:38.568168Z",
-          "updatedAt": "2026-11-26T08:41:38.568168Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.discond/discond",
-        "description": "Live discounts at UAE restaurants and shops across Fazaa, The Entertainer, Talabat and more.",
-        "title": "Discond",
-        "version": "1.0.0",
-        "websiteUrl": "https://www.discond.ae/en-us/developers",
-        "icons": [
-          {
-            "src": "https://www.discond.ae/icon-512-maskable.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "512x512"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mcp.discond.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-11-15T00:00:10.956009Z",
-          "publishedAt": "2026-11-15T00:00:10.956009Z",
-          "updatedAt": "2026-11-15T00:00:10.956009Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.discond/discond",
-        "description": "UAE restaurant picks and live discounts across Fazaa, The Entertainer, Talabat and more.",
-        "title": "Discond",
-        "version": "1.1.0",
-        "websiteUrl": "https://www.discond.ae/en-us/developers",
-        "icons": [
-          {
-            "src": "https://www.discond.ae/icon-512-maskable.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "512x512"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mcp.discond.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-11-15T13:42:27.118673Z",
-          "publishedAt": "2026-11-15T13:42:27.118673Z",
-          "updatedAt": "2026-11-15T13:42:27.118673Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.easyvoice/tts",
-        "description": "Hosted text-to-speech MCP server: 66 voices in 9 languages, long-form narration, podcasts.",
-        "title": "EasyVoice text to speech",
-        "version": "1.0.0",
-        "websiteUrl": "https://easyvoice.ae/tts-mcp-server",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://easyvoice.ae/api/mcp",
-            "headers": [
-              {
-                "description": "Bearer <your EasyVoice API key> (free key at https://easyvoice.ae/account/keys)",
-                "isRequired": true,
-                "isSecret": true,
-                "name": "Authorization"
-              }
-            ]
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-11T18:47:52.634428Z",
-          "publishedAt": "2026-10-11T18:47:52.634428Z",
-          "updatedAt": "2026-10-11T18:47:52.634428Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.employerofrecord/moha",
-        "description": "Hire in the UAE without a local company: guide, quotes and accounts via an Employer of Record.",
-        "title": "Moha: hire in the UAE",
-        "version": "1.0.0",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://employerofrecord.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-11-10T01:38:50.217032Z",
-          "publishedAt": "2026-11-10T01:38:50.217032Z",
-          "updatedAt": "2026-11-10T01:38:50.217032Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.employerofrecord/moha-account",
-        "description": "Act in your Moha workspace (OAuth): team, hires, approvals, time off, expenses, payroll.",
-        "title": "Moha: your account",
-        "version": "1.0.0",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://employerofrecord.ae/mcp/account"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-11-10T01:38:50.424244Z",
-          "publishedAt": "2026-11-10T01:38:50.424244Z",
-          "updatedAt": "2026-11-10T01:38:50.424244Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.framerfy/store-builder",
-        "description": "Build a Shopify-backed Framer store: sync products, theme, cart, checkout, publish and verify.",
-        "title": "Framerfy",
-        "version": "1.0.0",
-        "websiteUrl": "https://docs.framerfy.ae/ai-builder",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mcp.framerfy.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-11-12T12:19:25.872161Z",
-          "publishedAt": "2026-11-12T12:19:25.872161Z",
-          "updatedAt": "2026-11-12T12:19:25.872161Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.genosys/genosys",
-        "description": "Shop GENOSYS Korean skincare in the UAE from chat: find products, AED prices, order and pay.",
-        "title": "GENOSYS UAE",
-        "version": "1.1.0",
-        "websiteUrl": "https://genosys.ae/ai",
-        "icons": [
-          {
-            "src": "https://genosys.ae/icon-512x512.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "512x512"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://genosys.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-12T08:52:12.154288Z",
-          "publishedAt": "2026-10-12T08:52:12.154288Z",
-          "updatedAt": "2026-10-12T08:52:12.154288Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.genosys/genosys",
-        "description": "Shop GENOSYS Korean skincare in the UAE from chat: find products, AED prices, order and pay.",
-        "title": "GENOSYS UAE",
-        "version": "1.2.0",
-        "websiteUrl": "https://genosys.ae/ai",
-        "icons": [
-          {
-            "src": "https://genosys.ae/icon-512x512.png",
-            "mimeType": "image/png",
-            "sizes": [
-              "512x512"
-            ]
-          }
-        ],
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://genosys.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-12T09:33:58.36606Z",
-          "publishedAt": "2026-10-12T09:33:58.36606Z",
-          "updatedAt": "2026-10-12T09:33:58.36606Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.grovisor/grotax",
-        "description": "UAE Corporate Tax: CT computation, SBR, penalties, free zone test, TP and health-check.",
-        "title": "groTAX by Grovisor",
-        "version": "1.2.0",
-        "websiteUrl": "https://grovisor.ae/tools",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mcp.grovisor.ae/"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-02T03:01:23.583792Z",
-          "publishedAt": "2026-10-02T03:01:23.583792Z",
-          "updatedAt": "2026-10-02T03:01:23.583792Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.grovisor/grotax",
-        "description": "UAE Corporate Tax: CT computation, SBR, penalties, free zone test, TP and health-check.",
-        "title": "groTAX by Grovisor",
-        "version": "1.3.0",
-        "websiteUrl": "https://grovisor.ae/tools",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://mcp.grovisor.ae/"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-06T01:10:14.813856Z",
-          "publishedAt": "2026-10-06T01:10:14.813856Z",
-          "updatedAt": "2026-10-06T01:10:14.813856Z",
-          "isLatest": true
         }
       }
     }
