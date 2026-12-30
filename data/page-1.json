@@ -1298,6 +1298,31 @@
           "statusChangedAt": "2026-12-28T02:55:50.744907Z",
           "publishedAt": "2026-12-28T02:55:50.744907Z",
           "updatedAt": "2026-12-28T02:55:50.744907Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/drugs-in-development",
+        "description": "Search every drug in company trials by disease, target, phase, company, FDA date or first trial.",
+        "title": "Drug pipeline search: drugs in development",
+        "version": "1.2.0",
+        "websiteUrl": "https://newscience.ac/drug-pipeline-database",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/drugs-in-development"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-29T13:03:47.287201Z",
+          "publishedAt": "2026-12-29T13:03:47.287201Z",
+          "updatedAt": "2026-12-29T13:03:47.287201Z",
           "isLatest": true
         }
       }
@@ -2907,31 +2932,6 @@
           "statusChangedAt": "2026-09-30T10:34:55.977998Z",
           "publishedAt": "2026-09-30T10:34:55.977998Z",
           "updatedAt": "2026-09-30T10:34:55.977998Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.brainy/grocery-prices",
-        "description": "Dubai cost of living: groceries, schools, fuel, rent, utilities, phone plans, electronics and visas",
-        "title": "Dubai Cost of Living Prices",
-        "version": "1.1.0",
-        "websiteUrl": "https://prices.brainy.ae/developers.html",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://prices.brainy.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-10-02T04:58:59.331523Z",
-          "publishedAt": "2026-10-02T04:58:59.331523Z",
-          "updatedAt": "2026-10-02T04:58:59.331523Z",
           "isLatest": false
         }
       }
