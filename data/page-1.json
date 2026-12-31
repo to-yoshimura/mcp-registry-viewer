@@ -239,6 +239,31 @@
           "statusChangedAt": "2026-12-26T16:26:22.018494Z",
           "publishedAt": "2026-12-26T16:26:22.018494Z",
           "updatedAt": "2026-12-26T16:26:22.018494Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.compare/air-conditioners",
+        "description": "46 HVAC tools: live BTU/kW AC sizing (US/AU/NZ/EU), noise dB, 2027 rebates, quote check & prices.",
+        "title": "compare.ac: Live AC Sizing (BTU/kW, US/AU/NZ/EU), 2027 Rebates & HVAC Prices",
+        "version": "1.15.0",
+        "websiteUrl": "https://compare.ac/ai-assistants",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://compare.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-31T07:00:04.033546Z",
+          "publishedAt": "2026-12-31T07:00:04.033546Z",
+          "updatedAt": "2026-12-31T07:00:04.033546Z",
           "isLatest": true
         }
       }
@@ -954,6 +979,31 @@
           "statusChangedAt": "2026-12-29T07:26:48.208626Z",
           "publishedAt": "2026-12-29T07:26:48.208626Z",
           "updatedAt": "2026-12-29T07:26:48.208626Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/clinical-evidence",
+        "description": "Live DOI/arXiv paper evaluation, 8-discipline AI discovery lineage, trial results and FDA dates.",
+        "title": "NewScience",
+        "version": "1.15.0",
+        "websiteUrl": "https://newscience.ac/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-30T22:33:10.291086Z",
+          "publishedAt": "2026-12-30T22:33:10.291086Z",
+          "updatedAt": "2026-12-30T22:33:10.291086Z",
           "isLatest": true
         }
       }
@@ -1555,6 +1605,60 @@
           "statusChangedAt": "2026-12-26T17:23:35.186059Z",
           "publishedAt": "2026-12-26T17:23:35.186059Z",
           "updatedAt": "2026-12-26T17:23:35.186059Z",
+          "isLatest": true
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/scientific-discovery-evaluator",
+        "description": "Evaluate any DOI or arXiv paper live (NDI v2.4) and trace 8-discipline AI discovery lineage.",
+        "title": "AI scientific discovery evaluator & 8-discipline lineage",
+        "version": "1.0.0",
+        "websiteUrl": "https://newscience.ac/discoveries",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/scientific-discovery"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-30T22:31:30.473168Z",
+          "publishedAt": "2026-12-30T22:31:30.473168Z",
+          "updatedAt": "2026-12-30T22:31:30.473168Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/scientific-discovery-evaluator",
+        "description": "Live DOI/arXiv & portfolio due diligence (NDI v2.5 + Retraction Watch) & 8-discipline lineage.",
+        "title": "AI scientific discovery & portfolio due-diligence evaluator",
+        "repository": {
+          "url": "https://github.com/founden-bot/biotech-event-data",
+          "source": "github"
+        },
+        "version": "1.1.0",
+        "websiteUrl": "https://newscience.ac/discoveries",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/scientific-discovery"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2026-12-31T01:12:25.762408Z",
+          "publishedAt": "2026-12-31T01:12:25.762408Z",
+          "updatedAt": "2026-12-31T01:12:25.762408Z",
           "isLatest": true
         }
       }
@@ -2812,126 +2916,6 @@
           "statusChangedAt": "2026-11-27T04:29:08.238981Z",
           "publishedAt": "2026-11-27T04:29:08.238981Z",
           "updatedAt": "2026-11-27T04:29:08.238981Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.brainy/brainy-48",
-        "description": "Custom, model-agnostic AI automation. Free 48h diagnosis, receipts-to-Excel.",
-        "version": "0.4.0",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://48.brainy.ae/mcp"
-          }
-        ],
-        "_meta": {
-          "io.modelcontextprotocol.registry/publisher-provided": {
-            "tools": [
-              "list_automations",
-              "estimate_diagnosis",
-              "request_free_diagnosis",
-              "quote_automations",
-              "receipts_to_spreadsheet_free",
-              "compare_ai_seat_costs"
-            ]
-          }
-        }
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-14T10:28:56.373601Z",
-          "publishedAt": "2026-12-14T10:28:56.373601Z",
-          "updatedAt": "2026-12-14T10:28:56.373601Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.brainy/brainy-48",
-        "description": "Custom, model-agnostic AI automation. Free 48h diagnosis, receipts-to-Excel.",
-        "version": "0.4.1",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://48.brainy.ae/mcp"
-          }
-        ],
-        "_meta": {
-          "io.modelcontextprotocol.registry/publisher-provided": {
-            "tools": [
-              "list_automations",
-              "estimate_diagnosis",
-              "request_free_diagnosis",
-              "quote_automations",
-              "receipts_to_spreadsheet_free",
-              "compare_ai_seat_costs"
-            ]
-          }
-        }
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-26T07:05:16.256179Z",
-          "publishedAt": "2026-12-26T07:05:16.256179Z",
-          "updatedAt": "2026-12-26T07:05:16.256179Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.brainy/chef-recipes",
-        "description": "Search and read published recipes, ingredients, steps and cooking times.",
-        "title": "Brainy Chef Recipes",
-        "version": "1.0.0",
-        "websiteUrl": "https://chef.brainy.ae/ai-assistants",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://chef.brainy.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-12-25T10:46:14.225952Z",
-          "publishedAt": "2026-12-25T10:46:14.225952Z",
-          "updatedAt": "2026-12-25T10:46:14.225952Z",
-          "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.brainy/grocery-prices",
-        "description": "Compare Dubai grocery lists, observed prices, delivery rules and indicative online offers in AED.",
-        "title": "Dubai Grocery Prices",
-        "version": "1.0.0",
-        "websiteUrl": "https://prices.brainy.ae/developers.html",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://prices.brainy.ae/mcp"
-          }
-        ]
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-09-30T10:34:55.977998Z",
-          "publishedAt": "2026-09-30T10:34:55.977998Z",
-          "updatedAt": "2026-09-30T10:34:55.977998Z",
           "isLatest": false
         }
       }
