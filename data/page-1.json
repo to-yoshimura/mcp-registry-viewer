@@ -264,6 +264,31 @@
           "statusChangedAt": "2026-12-31T07:00:04.033546Z",
           "publishedAt": "2026-12-31T07:00:04.033546Z",
           "updatedAt": "2026-12-31T07:00:04.033546Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.compare/air-conditioners",
+        "description": "48 compact HVAC tools: live BTU/kW AC sizing (US/AU/NZ/ZA/EU), fit checkers, 2027 rebates & prices.",
+        "title": "compare.ac: Live AC Sizing (BTU/kW, US/AU/NZ/ZA/EU), 2027 Rebates & HVAC Prices",
+        "version": "1.16.0",
+        "websiteUrl": "https://compare.ac/ai-assistants",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://compare.ac/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2027-01-02T00:29:24.412912Z",
+          "publishedAt": "2027-01-02T00:29:24.412912Z",
+          "updatedAt": "2027-01-02T00:29:24.412912Z",
           "isLatest": true
         }
       }
@@ -1489,6 +1514,31 @@
           "statusChangedAt": "2026-12-29T07:26:48.012856Z",
           "publishedAt": "2026-12-29T07:26:48.012856Z",
           "updatedAt": "2026-12-29T07:26:48.012856Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/jpm-healthcare-conference-2027",
+        "description": "JPM 2027 talks, side events, 50 audited products & PDUFA vs Phase 2/3 Catalyst risk tiers (PROSP).",
+        "title": "J.P. Morgan Healthcare Conference 2027 schedule & risk tiers",
+        "version": "1.2.0",
+        "websiteUrl": "https://newscience.ac/jpm-healthcare-conference-2027",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/jpm-2027"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2027-01-02T07:59:57.707666Z",
+          "publishedAt": "2027-01-02T07:59:57.707666Z",
+          "updatedAt": "2027-01-02T07:59:57.707666Z",
           "isLatest": true
         }
       }
@@ -1659,6 +1709,31 @@
           "statusChangedAt": "2026-12-31T01:12:25.762408Z",
           "publishedAt": "2026-12-31T01:12:25.762408Z",
           "updatedAt": "2026-12-31T01:12:25.762408Z",
+          "isLatest": false
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "ac.newscience/scientific-discovery-evaluator",
+        "description": "Live DOI/arXiv & clinical trial audit dossiers: Retraction Watch lineage & primary-source evidence.",
+        "title": "AI scientific discovery evaluator & 8-discipline lineage",
+        "version": "1.2.0",
+        "websiteUrl": "https://newscience.ac/discoveries",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://newscience.ac/api/mcp/scientific-discovery"
+          }
+        ]
+      },
+      "_meta": {
+        "io.modelcontextprotocol.registry/official": {
+          "status": "active",
+          "statusChangedAt": "2027-01-02T08:00:00.864349Z",
+          "publishedAt": "2027-01-02T08:00:00.864349Z",
+          "updatedAt": "2027-01-02T08:00:00.864349Z",
           "isLatest": true
         }
       }
@@ -2818,105 +2893,6 @@
           "publishedAt": "2026-11-18T08:38:22.385581Z",
           "updatedAt": "2026-11-18T08:38:22.385581Z",
           "isLatest": true
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.brainy/brainy-48",
-        "description": "Automation catalogue and free 48-hour diagnosis for the UAE and Spain.",
-        "version": "0.1.0",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://48.brainy.ae/mcp"
-          }
-        ],
-        "_meta": {
-          "io.modelcontextprotocol.registry/publisher-provided": {
-            "tools": [
-              "list_automations",
-              "estimate_diagnosis",
-              "request_free_diagnosis"
-            ]
-          }
-        }
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-11-23T06:46:39.373535Z",
-          "publishedAt": "2026-11-23T06:46:39.373535Z",
-          "updatedAt": "2026-11-23T06:46:39.373535Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.brainy/brainy-48",
-        "description": "Custom, model-agnostic AI automation for UAE & Spain, with a free 48h diagnosis.",
-        "version": "0.2.0",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://48.brainy.ae/mcp"
-          }
-        ],
-        "_meta": {
-          "io.modelcontextprotocol.registry/publisher-provided": {
-            "tools": [
-              "list_automations",
-              "estimate_diagnosis",
-              "request_free_diagnosis",
-              "compare_ai_seat_costs"
-            ]
-          }
-        }
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-11-24T10:54:06.601816Z",
-          "publishedAt": "2026-11-24T10:54:06.601816Z",
-          "updatedAt": "2026-11-24T10:54:06.601816Z",
-          "isLatest": false
-        }
-      }
-    },
-    {
-      "server": {
-        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-        "name": "ae.brainy/brainy-48",
-        "description": "Custom, model-agnostic AI automation. Free 48h diagnosis, receipts-to-Excel.",
-        "version": "0.3.0",
-        "remotes": [
-          {
-            "type": "streamable-http",
-            "url": "https://48.brainy.ae/mcp"
-          }
-        ],
-        "_meta": {
-          "io.modelcontextprotocol.registry/publisher-provided": {
-            "tools": [
-              "list_automations",
-              "estimate_diagnosis",
-              "request_free_diagnosis",
-              "receipts_to_spreadsheet_free",
-              "compare_ai_seat_costs"
-            ]
-          }
-        }
-      },
-      "_meta": {
-        "io.modelcontextprotocol.registry/official": {
-          "status": "active",
-          "statusChangedAt": "2026-11-27T04:29:08.238981Z",
-          "publishedAt": "2026-11-27T04:29:08.238981Z",
-          "updatedAt": "2026-11-27T04:29:08.238981Z",
-          "isLatest": false
         }
       }
     }
